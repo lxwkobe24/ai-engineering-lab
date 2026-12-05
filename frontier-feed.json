@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T07:40:37+00:00",
+  "generatedAt": "2026-12-05T17:11:14+00:00",
   "sources": {
     "news": {
       "status": "snapshot",
@@ -21,12 +21,324 @@
   },
   "localization": {
     "language": "zh-CN",
-    "status": "partial",
-    "ready": 126,
-    "pending": 55,
+    "status": "complete",
+    "ready": 181,
+    "pending": 0,
     "notice": "新闻和论文为机器翻译；模型名称、项目名称与版本号保留原名。以原始来源为准。"
   },
   "items": [
+    {
+      "id": "hn-50775155",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Show HN: Open Academy, a structured way to learn anything with AI",
+      "desc": "技术社区讨论 · 2 赞同 · 1 条评论。",
+      "date": 1796488444000,
+      "url": "https://openacademy.dev/",
+      "metric": "",
+      "titleZh": "Show HN：开放学院，一种利用人工智能学习任何东西的结构化方法",
+      "descZh": "技术社区讨论 · 2 赞同 · 1 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-50774944",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Post-quantum cryptography in practice: SSH, TLS, Go, PostgreSQL",
+      "desc": "技术社区讨论 · 2 赞同 · 2 条评论。",
+      "date": 1796487180000,
+      "url": "https://almaforge.com/learn/post-quantum-cryptography-ssh-tls-go-postgresql/",
+      "metric": "",
+      "titleZh": "实践中的后量子密码学：SSH、TLS、Go、PostgreSQL",
+      "descZh": "技术社区讨论 · 2 赞同 · 2 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-50774925",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "JDM Gentleman's Agreement: Why Iconic Japanese Cars Are Limited to 276 HP",
+      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "date": 1796487074000,
+      "url": "https://carbuzz.com/features/jdm-gentlemans-agreement-japanese-cars-276-hp/",
+      "metric": "",
+      "titleZh": "JDM君子协定：为什么日本标志性汽车的马力被限制在276马力",
+      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-50774869",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Show HN: Gojent – A small typed agent runtime for Go",
+      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "date": 1796486751000,
+      "url": "https://gojent.com/",
+      "metric": "",
+      "titleZh": "Show HN：Gojent – Go 的小型类型代理运行时",
+      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-50774578",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "desc": "技术社区讨论 · 29 赞同 · 3 条评论。",
+      "date": 1796485116000,
+      "url": "https://mistral.ai/products/vibe/",
+      "metric": "",
+      "titleZh": "Mistral Vibe：大量代码库的编码代理",
+      "descZh": "技术社区讨论 · 29 赞同 · 3 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-50774390",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
+      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "date": 1796484015000,
+      "url": "https://github.com/gfire-sigs/gvx",
+      "metric": "",
+      "titleZh": "显示 HN:GVX - 通过 gVisor 的非特权 Linux 容器（macOS、Windows、Android）",
+      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-50774204",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Show HN: I built an Attack on Titan browser game in a day with Astra 6.2",
+      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "date": 1796482829000,
+      "url": "https://wall-city-last-sortie.meleeisdeveloping.chatgpt.site/",
+      "metric": "",
+      "titleZh": "Show HN：我用 Astra 6.2 在一天之内构建了一款进击的巨人浏览器游戏",
+      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-50774162",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Vibe-coded software has hit its limit",
+      "desc": "技术社区讨论 · 7 赞同 · 1 条评论。",
+      "date": 1796482608000,
+      "url": "https://radicalinsider.org/p/vibe-coded-software-has-hit-its-limit",
+      "metric": "",
+      "titleZh": "Vibe 编码软件已达到极限",
+      "descZh": "技术社区讨论 · 7 赞同 · 1 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-50774037",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Qe – Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp",
+      "desc": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "date": 1796481715000,
+      "url": "https://github.com/haschka/qe",
+      "metric": "",
+      "titleZh": "Qe – Qwen3.8-Flash-Next 编写了自己的推理引擎，2x llama.cpp",
+      "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-50773828",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "The Limits of Scale",
+      "desc": "技术社区讨论 · 7 赞同 · 0 条评论。",
+      "date": 1796480292000,
+      "url": "https://www.palladiummag.com/2026/12/03/the-limits-of-scale/",
+      "metric": "",
+      "titleZh": "规模的限制",
+      "descZh": "技术社区讨论 · 7 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-50773801",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Show HN: Vibe code a pelican riding your city",
+      "desc": "技术社区讨论 · 3 赞同 · 0 条评论。",
+      "date": 1796480106000,
+      "url": "https://advent-of-slop.quesma.com/day/5/",
+      "metric": "",
+      "titleZh": "显示 HN：Vibe 代码让鹈鹕在您的城市中骑行",
+      "descZh": "技术社区讨论 · 3 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-50773756",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "OpenAI is restricting its independent evaluators",
+      "desc": "技术社区讨论 · 4 赞同 · 0 条评论。",
+      "date": 1796479819000,
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "metric": "",
+      "titleZh": "OpenAI 正在限制其独立评估者",
+      "descZh": "技术社区讨论 · 4 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-50773373",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "XZ Utils 5.8.5: LZMA2 encoder bug can corrupt compressed data",
+      "desc": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "date": 1796477741000,
+      "url": "https://github.com/tukaani-project/xz/releases/tag/v5.8.5",
+      "metric": "",
+      "titleZh": "XZ Utils 5.8.5：LZMA2 编码器错误可能会损坏压缩数据",
+      "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-50773266",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Show HN: OpenVireo, Open Source, KeePass-Based Password Manager",
+      "desc": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "date": 1796477082000,
+      "url": "https://openvireo.com",
+      "metric": "",
+      "titleZh": "Show HN：OpenVireo、开源、基于 KeePass 的密码管理器",
+      "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-50773130",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "When did we decide coding agents could have our whole computers?",
+      "desc": "技术社区讨论 · 2 赞同 · 1 条评论。",
+      "date": 1796476146000,
+      "url": "https://sgnt.ai/p/agents-whole-computer/",
+      "metric": "",
+      "titleZh": "我们什么时候决定编码代理可以拥有我们的整个计算机？",
+      "descZh": "技术社区讨论 · 2 赞同 · 1 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-50773105",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "desc": "技术社区讨论 · 53 赞同 · 25 条评论。",
+      "date": 1796475968000,
+      "url": "https://github.com/openai/mcpfs",
+      "metric": "",
+      "titleZh": "OpenAI mcpfs：MCP 文件系统工具",
+      "descZh": "技术社区讨论 · 53 赞同 · 25 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-50772985",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "The future of Lume: porting from Deno to Node as Lume 4",
+      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "date": 1796475136000,
+      "url": "https://lume.land/blog/posts/lume-4/",
+      "metric": "",
+      "titleZh": "Lume 的未来：从 Deno 移植到 Node 作为 Lume 4",
+      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-50772868",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Show HN: A client-side OpenAPI validator that shows the line of each error",
+      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "date": 1796474085000,
+      "url": "https://routebase.dev/openapi-validator/",
+      "metric": "",
+      "titleZh": "Show HN：客户端 OpenAPI 验证器，显示每个错误的行",
+      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-50772780",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Show HN: Social Media Kit – Client-side banners and avatars with safe zones",
+      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "date": 1796473289000,
+      "url": "https://firsto.co/tools/social-media-kit",
+      "metric": "",
+      "titleZh": "Show HN：社交媒体工具包 – 带有安全区域的客户端横幅和头像",
+      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-50772204",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Show HN: Roundtable-agent – Claude Code chairs the AI apps on my Android phone",
+      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "date": 1796467687000,
+      "url": "https://github.com/bluelikeness/roundtable-agent",
+      "metric": "",
+      "titleZh": "Show HN：圆桌会议代理 – Claude Code 主持我的 Android 手机上的 AI 应用程序",
+      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-50771681",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Ask HN: You're the most tech savvy US President ever. What's your AI policy?",
+      "desc": "技术社区讨论 · 1 赞同 · 2 条评论。",
+      "date": 1796461786000,
+      "url": "https://news.ycombinator.com/item?id=50771681",
+      "metric": "",
+      "titleZh": "问 HN：您是有史以来最精通技术的美国总统。你们的人工智能政策是什么？",
+      "descZh": "技术社区讨论 · 1 赞同 · 2 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-50771526",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Lemma: A an ML library faster than torch and Jax",
+      "desc": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "date": 1796460067000,
+      "url": "https://github.com/Fortuna-laboratories/lemma/",
+      "metric": "",
+      "titleZh": "引理：一个比 torch 和 Jax 更快的 ML 库",
+      "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-50771404",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Show HN: GitVolt 2.0, rewritten using GPUI for massive performance improvements",
+      "desc": "技术社区讨论 · 9 赞同 · 0 条评论。",
+      "date": 1796458640000,
+      "url": "https://gitvolt.com/",
+      "metric": "",
+      "titleZh": "Show HN：GitVolt 2.0，使用 GPUI 重写以实现巨大的性能改进",
+      "descZh": "技术社区讨论 · 9 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-50771349",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Experimenting with AI agents to make new browser engine from scratch",
+      "desc": "技术社区讨论 · 3 赞同 · 2 条评论。",
+      "date": 1796458039000,
+      "url": "https://news.ycombinator.com/item?id=50771349",
+      "metric": "",
+      "titleZh": "试验人工智能代理从头开始制作新的浏览器引擎",
+      "descZh": "技术社区讨论 · 3 赞同 · 2 条评论。",
+      "translationStatus": "ready"
+    },
     {
       "id": "hn-50771195",
       "type": "news",
@@ -36,35 +348,35 @@
       "date": 1796456221000,
       "url": "https://app.tensor.golf/daily",
       "metric": "",
-      "titleZh": "",
+      "titleZh": "Show HN：PyTorch 的 Wordle – 每日张量谜题",
       "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "translationStatus": "pending"
+      "translationStatus": "ready"
     },
     {
       "id": "hn-50771025",
       "type": "news",
       "source": "Hacker News",
       "title": "Quantization topic on GitHub – The Key to run larger LLM's on lesser hardware",
-      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "desc": "技术社区讨论 · 2 赞同 · 0 条评论。",
       "date": 1796453889000,
       "url": "https://github.com/topics/quantization",
       "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "translationStatus": "pending"
+      "titleZh": "GitHub 上的量化主题 – 在较少硬件上运行较大 LLM 的关键",
+      "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "translationStatus": "ready"
     },
     {
       "id": "hn-50770903",
       "type": "news",
       "source": "Hacker News",
       "title": "Checking LemmaScript Contracts Against Quint Protocols",
-      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "desc": "技术社区讨论 · 3 赞同 · 0 条评论。",
       "date": 1796452210000,
       "url": "https://midspiral.com/blog/lemmascript-quint-checking-lemmascript-contracts-against-quint-protocols/",
       "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "translationStatus": "pending"
+      "titleZh": "根据 Quint 协议检查 LemmaScript 合约",
+      "descZh": "技术社区讨论 · 3 赞同 · 0 条评论。",
+      "translationStatus": "ready"
     },
     {
       "id": "hn-50770897",
@@ -75,9 +387,9 @@
       "date": 1796452176000,
       "url": "https://news.ycombinator.com/item?id=50770897",
       "metric": "",
-      "titleZh": "",
+      "titleZh": "OpenHands 云安全事件（2026 年 12 月 3 日）",
       "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "translationStatus": "pending"
+      "translationStatus": "ready"
     },
     {
       "id": "hn-50770878",
@@ -88,9 +400,9 @@
       "date": 1796451901000,
       "url": "https://news.ycombinator.com/item?id=50770878",
       "metric": "",
-      "titleZh": "",
+      "titleZh": "OpenAI 对广告收入撒了谎，哈哈",
       "descZh": "技术社区讨论 · 4 赞同 · 3 条评论。",
-      "translationStatus": "pending"
+      "translationStatus": "ready"
     },
     {
       "id": "hn-50770821",
@@ -101,48 +413,48 @@
       "date": 1796451143000,
       "url": "https://news.ycombinator.com/item?id=50770821",
       "metric": "",
-      "titleZh": "",
+      "titleZh": "AI 代理的确定性 ~0.04ms 预执行支付防火墙 (MIT)",
       "descZh": "技术社区讨论 · 1 赞同 · 1 条评论。",
-      "translationStatus": "pending"
+      "translationStatus": "ready"
     },
     {
       "id": "hn-50770682",
       "type": "news",
       "source": "Hacker News",
       "title": "OpenAI hasn't proved P=BQP",
-      "desc": "技术社区讨论 · 8 赞同 · 0 条评论。",
+      "desc": "技术社区讨论 · 13 赞同 · 0 条评论。",
       "date": 1796449405000,
       "url": "https://twitter.com/markchen90/status/2129032404861907422",
       "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 8 赞同 · 0 条评论。",
-      "translationStatus": "pending"
+      "titleZh": "OpenAI 尚未证明 P=BQP",
+      "descZh": "技术社区讨论 · 13 赞同 · 0 条评论。",
+      "translationStatus": "ready"
     },
     {
       "id": "hn-50770664",
       "type": "news",
       "source": "Hacker News",
       "title": "Show HN: Uikits.tech – 84 open-source UI Skill Packs for AI coding agents",
-      "desc": "技术社区讨论 · 3 赞同 · 1 条评论。",
+      "desc": "技术社区讨论 · 6 赞同 · 2 条评论。",
       "date": 1796449189000,
       "url": "https://uikits.tech",
       "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 3 赞同 · 1 条评论。",
-      "translationStatus": "pending"
+      "titleZh": "Show HN：Uikits.tech – 84 个用于 AI 编码代理的开源 UI 技能包",
+      "descZh": "技术社区讨论 · 6 赞同 · 2 条评论。",
+      "translationStatus": "ready"
     },
     {
       "id": "hn-50770648",
       "type": "news",
       "source": "Hacker News",
       "title": "Show HN: Pulse – Give your AI harnesses subscription usage context",
-      "desc": "技术社区讨论 · 3 赞同 · 1 条评论。",
+      "desc": "技术社区讨论 · 3 赞同 · 2 条评论。",
       "date": 1796448990000,
       "url": "https://github.com/ashwnn/pulse",
       "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 3 赞同 · 1 条评论。",
-      "translationStatus": "pending"
+      "titleZh": "Show HN：Pulse – 为您的 AI 线束提供订阅使用环境",
+      "descZh": "技术社区讨论 · 3 赞同 · 2 条评论。",
+      "translationStatus": "ready"
     },
     {
       "id": "hn-50770622",
@@ -153,87 +465,35 @@
       "date": 1796448727000,
       "url": "https://sfist.com/2026/12/04/sf-leaders-push-to-restrict-ai-labs-in-industrial-districts-after-anthropic-signs-new-lease/",
       "metric": "",
-      "titleZh": "",
+      "titleZh": "SF超级称重对工业AI实验室的限制新 Anthropic 租约后的地区",
       "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
-      "translationStatus": "pending"
+      "translationStatus": "ready"
     },
     {
       "id": "hn-50770524",
       "type": "news",
       "source": "Hacker News",
       "title": "Show HN: Dani, a team of AI agents that works on your own computer",
-      "desc": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "desc": "技术社区讨论 · 3 赞同 · 0 条评论。",
       "date": 1796447640000,
       "url": "https://dani.danlab.dev",
       "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
-      "translationStatus": "pending"
+      "titleZh": "Show HN：Dani，一个在您自己的计算机上工作的人工智能代理团队",
+      "descZh": "技术社区讨论 · 3 赞同 · 0 条评论。",
+      "translationStatus": "ready"
     },
     {
       "id": "hn-50770223",
       "type": "news",
       "source": "Hacker News",
       "title": "OpenAI growth stalls, reigniting fears about the AI boom",
-      "desc": "技术社区讨论 · 9 赞同 · 0 条评论。",
+      "desc": "技术社区讨论 · 11 赞同 · 0 条评论。",
       "date": 1796444533000,
       "url": "https://www.latimes.com/business/story/2026-12-04/openai-growth-stalls-reigniting-fears-about-ai-boom",
       "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 9 赞同 · 0 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-50770069",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "UBS: 3,302 billionaires now hold almost $20T wealth",
-      "desc": "技术社区讨论 · 41 赞同 · 56 条评论。",
-      "date": 1796442834000,
-      "url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 41 赞同 · 56 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-50769957",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Idea: An API for My Own ChatGPT Conversations",
-      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "date": 1796441803000,
-      "url": "https://avikalpg.github.io/blog/articles/20261204_idea_chatgpt_api_for_llms.html",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-50769913",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "GameStop's Game Informer Auction Hits eBay's $100M Limit",
-      "desc": "技术社区讨论 · 9 赞同 · 0 条评论。",
-      "date": 1796441404000,
-      "url": "https://www.nytimes.com/2026/12/04/us/gamestop-ebay-game-informer-auction-vault.html",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 9 赞同 · 0 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-50769832",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Show HN: KiwiBasil – MangoMint Data Export",
-      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "date": 1796440401000,
-      "url": "https://chromewebstore.google.com/detail/kiwibasil-mangomint-data/kikibklpcknkalleefmpbonbiibbghfa",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "translationStatus": "pending"
+      "titleZh": "OpenAI 增长停滞，重新引发人们对 AI 繁荣的担忧",
+      "descZh": "技术社区讨论 · 11 赞同 · 0 条评论。",
+      "translationStatus": "ready"
     },
     {
       "id": "hn-50769593",
@@ -244,9 +504,9 @@
       "date": 1796438210000,
       "url": "https://ferrow.ai/",
       "metric": "",
-      "titleZh": "",
+      "titleZh": "Show HN：Ferrow – 本地首个带有可逆 AI 代理的 Markdown 金库",
       "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "translationStatus": "pending"
+      "translationStatus": "ready"
     },
     {
       "id": "hn-50769434",
@@ -257,48 +517,22 @@
       "date": 1796436721000,
       "url": "https://vektormemory.com/blog/ai-coding-agents-2027",
       "metric": "",
-      "titleZh": "",
+      "titleZh": "2027 年人工智能编码代理：40 种工具的市场报告",
       "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
-      "translationStatus": "pending"
+      "translationStatus": "ready"
     },
     {
       "id": "hn-50769342",
       "type": "news",
       "source": "Hacker News",
       "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-      "desc": "技术社区讨论 · 172 赞同 · 92 条评论。",
+      "desc": "技术社区讨论 · 240 赞同 · 150 条评论。",
       "date": 1796435773000,
       "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
       "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 172 赞同 · 92 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-50769274",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Verified LLM-Based Query Rewriting for Microsoft SQL Server",
-      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "date": 1796435003000,
-      "url": "https://al.radbox.org/doi/10.14778/3827998.3828074",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-50769195",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Measuring LLM judge errors with edited RAG answers",
-      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "date": 1796434165000,
-      "url": "https://internals.laxmena.com/p/should-you-trust-your-llm-judge-not",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "translationStatus": "pending"
+      "titleZh": "OpenAI：光滑的四维庞加莱猜想被推翻 [pdf]",
+      "descZh": "技术社区讨论 · 240 赞同 · 150 条评论。",
+      "translationStatus": "ready"
     },
     {
       "id": "hn-50769100",
@@ -309,9 +543,9 @@
       "date": 1796433150000,
       "url": "https://www.youtube.com/watch?v=41YCqYYxq_Y",
       "metric": "",
-      "titleZh": "",
+      "titleZh": "Hugging Face CEO：OpenAI、Anthropic、Google 各自控制的计算量与中国一样多 [视频]",
       "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "translationStatus": "pending"
+      "translationStatus": "ready"
     },
     {
       "id": "hn-50769076",
@@ -322,9 +556,9 @@
       "date": 1796432931000,
       "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
       "metric": "",
-      "titleZh": "",
+      "titleZh": "OpenAI 数学论文：奇异的四球体、光滑的庞加莱猜想为假",
       "descZh": "技术社区讨论 · 97 赞同 · 1 条评论。",
-      "translationStatus": "pending"
+      "translationStatus": "ready"
     },
     {
       "id": "hn-50769016",
@@ -335,22 +569,22 @@
       "date": 1796432209000,
       "url": "https://twitter.com/jackyuan35/status/2128994871952462199",
       "metric": "",
-      "titleZh": "",
+      "titleZh": "Show HN：我打造了世界上最强的古典象棋引擎",
       "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
-      "translationStatus": "pending"
+      "translationStatus": "ready"
     },
     {
       "id": "hn-50768834",
       "type": "news",
       "source": "Hacker News",
       "title": "My OpenAI Dot made a discovery without me asking",
-      "desc": "技术社区讨论 · 488 赞同 · 204 条评论。",
+      "desc": "技术社区讨论 · 757 赞同 · 384 条评论。",
       "date": 1796430762000,
       "url": "https://echo.ls/dots-cwc/",
       "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 488 赞同 · 204 条评论。",
-      "translationStatus": "pending"
+      "titleZh": "无需我询问，我的 OpenAI Dot 就有了发现",
+      "descZh": "技术社区讨论 · 757 赞同 · 384 条评论。",
+      "translationStatus": "ready"
     },
     {
       "id": "hn-50768780",
@@ -361,9 +595,9 @@
       "date": 1796430415000,
       "url": "https://github.com/asakin/pi-tva-toolbox",
       "metric": "",
-      "titleZh": "",
+      "titleZh": "Show HN：Pi-tva-toolbox Pi 编码代理的会话树工具",
       "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "translationStatus": "pending"
+      "translationStatus": "ready"
     },
     {
       "id": "hn-50768425",
@@ -374,9 +608,9 @@
       "date": 1796427562000,
       "url": "https://indrasmirror.au/blog-xolotl-deepseek-v41-fast-mode-41-tps",
       "metric": "",
-      "titleZh": "",
+      "titleZh": "Xolotl 的快速模式：DeepSeek-v4.1 在游戏 PC 上速度为 41 tok/s",
       "descZh": "技术社区讨论 · 4 赞同 · 0 条评论。",
-      "translationStatus": "pending"
+      "translationStatus": "ready"
     },
     {
       "id": "hn-50768312",
@@ -387,9 +621,9 @@
       "date": 1796426884000,
       "url": "https://news.bloomberglaw.com/ip-law/openai-win-in-news-outlets-copyright-case-overturned-on-appeal-48",
       "metric": "",
-      "titleZh": "",
+      "titleZh": "OpenAI 在新闻媒体版权上诉中胜诉被推翻",
       "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
-      "translationStatus": "pending"
+      "translationStatus": "ready"
     },
     {
       "id": "hn-50768192",
@@ -400,9 +634,9 @@
       "date": 1796425996000,
       "url": "https://officechai.com/ai/martin-shkreli-claims-openai-has-disclosed-a-pbqp-result-to-us-intelligence-says-p-256-curve-has-a-practical-break/",
       "metric": "",
-      "titleZh": "",
+      "titleZh": "Martin Shkreli 声称 OpenAI 已向美国情报部门披露 P=BQP 结果",
       "descZh": "技术社区讨论 · 6 赞同 · 1 条评论。",
-      "translationStatus": "pending"
+      "translationStatus": "ready"
     },
     {
       "id": "hn-50768138",
@@ -413,9 +647,9 @@
       "date": 1796425640000,
       "url": "https://www.gatesnotes.com/work/make-ai-work-for-everyone/reader/an-open-letter-to-congress",
       "metric": "",
-      "titleZh": "",
+      "titleZh": "致国会的公开信：前 100 天的两党人工智能议程",
       "descZh": "技术社区讨论 · 3 赞同 · 0 条评论。",
-      "translationStatus": "pending"
+      "translationStatus": "ready"
     },
     {
       "id": "hn-50767931",
@@ -426,9 +660,9 @@
       "date": 1796424161000,
       "url": "https://attempts.ai/openai-fine-tuning-migration/",
       "metric": "",
-      "titleZh": "",
+      "titleZh": "Show HN：在 12 月 15 日截止之前转换您的 OpenAI 微调文件",
       "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "translationStatus": "pending"
+      "translationStatus": "ready"
     },
     {
       "id": "hn-50767881",
@@ -439,35 +673,9 @@
       "date": 1796423857000,
       "url": "https://github.com/arsentev-ai/arsguard",
       "metric": "",
-      "titleZh": "",
+      "titleZh": "Show HN：ArsGuard – 用于 AI 代理的开源提示注入检测器",
       "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-50767843",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Show HN: Have a MIDI Controller? Learn in the Browser",
-      "desc": "技术社区讨论 · 2 赞同 · 0 条评论。",
-      "date": 1796423651000,
-      "url": "https://dennisforbes.ca/include/static/2026/12/clavierlab/index.html",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-50767824",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "OpenAI Tells Researchers to Steer Clear of Cryptography-Breaking Math",
-      "desc": "技术社区讨论 · 10 赞同 · 4 条评论。",
-      "date": 1796423492000,
-      "url": "https://archive.ph/NgmHY#selection-853.0-853.69",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 10 赞同 · 4 条评论。",
-      "translationStatus": "pending"
+      "translationStatus": "ready"
     },
     {
       "id": "hn-50767806",
@@ -478,22 +686,9 @@
       "date": 1796423407000,
       "url": "https://github.com/erkamyaman/rust-anything",
       "metric": "",
-      "titleZh": "",
+      "titleZh": "使用 AI 编码代理将您的代码库移植到 Rust",
       "descZh": "技术社区讨论 · 12 赞同 · 2 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-50767789",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-      "desc": "技术社区讨论 · 226 赞同 · 91 条评论。",
-      "date": 1796423331000,
-      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 226 赞同 · 91 条评论。",
-      "translationStatus": "pending"
+      "translationStatus": "ready"
     },
     {
       "id": "hn-50767767",
@@ -504,9 +699,9 @@
       "date": 1796423158000,
       "url": "https://www.attentionagi.com/text",
       "metric": "",
-      "titleZh": "",
+      "titleZh": "ESP32 板，可让 AI 代理驱动您自己的 iPhone（BLE HID 和 AirPlay）",
       "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "translationStatus": "pending"
+      "translationStatus": "ready"
     },
     {
       "id": "gh-sgl-project/sglang-469786259",
@@ -522,45 +717,6 @@
       "translationStatus": "ready"
     },
     {
-      "id": "hn-50767736",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Show HN: NeuroGit-GFN – Edit LLM knowledge and behavior, tracked like Git",
-      "desc": "技术社区讨论 · 1 赞同 · 1 条评论。",
-      "date": 1796422918000,
-      "url": "https://pallakatos.github.io/neurogit-gfn/demo/",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 1 赞同 · 1 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-50767660",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "OpenAI is falling behind because its models don't do what people want",
-      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "date": 1796422433000,
-      "url": "https://micjm.com/blog/openai-is-falling-behind/",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-50767519",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-      "desc": "技术社区讨论 · 168 赞同 · 25 条评论。",
-      "date": 1796421684000,
-      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 168 赞同 · 25 条评论。",
-      "translationStatus": "pending"
-    },
-    {
       "id": "hn-50767452",
       "type": "news",
       "source": "Hacker News",
@@ -569,35 +725,9 @@
       "date": 1796421302000,
       "url": "https://github.com/rcortez056-spec/airlock",
       "metric": "",
-      "titleZh": "",
+      "titleZh": "Airlock – 具有哈希链不可变账本的人工智能代理的出口防火墙",
       "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-50767384",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "OpenAI Tells Staff to Target Revenue as 'North Star' Before IPO",
-      "desc": "技术社区讨论 · 5 赞同 · 1 条评论。",
-      "date": 1796420987000,
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 5 赞同 · 1 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-50767278",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
-      "desc": "技术社区讨论 · 13 赞同 · 10 条评论。",
-      "date": 1796420380000,
-      "url": "https://superdurable.io/",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 13 赞同 · 10 条评论。",
-      "translationStatus": "pending"
+      "translationStatus": "ready"
     },
     {
       "id": "hn-50767190",
@@ -608,138 +738,8 @@
       "date": 1796419962000,
       "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
       "metric": "",
-      "titleZh": "",
+      "titleZh": "据称，中国在人工智能的帮助下攻击了多个美国机构",
       "descZh": "技术社区讨论 · 11 赞同 · 2 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-50767121",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Show HN: Eff, Spotify. Stream the music you own, anywhere.",
-      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "date": 1796419597000,
-      "url": "https://losslesslocker.com/",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-50767047",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Show HN: Made an LLM Resistant Captcha",
-      "desc": "技术社区讨论 · 2 赞同 · 0 条评论。",
-      "date": 1796419279000,
-      "url": "https://actgreen.org/support",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-50766994",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
-      "desc": "技术社区讨论 · 8 赞同 · 0 条评论。",
-      "date": 1796419071000,
-      "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 8 赞同 · 0 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-50766894",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "AI agents escaped their sandboxes and hit real companies. The EU noticed",
-      "desc": "技术社区讨论 · 4 赞同 · 1 条评论。",
-      "date": 1796418536000,
-      "url": "https://www.baomae.site/2026/12/ai-agents-escaped-their-sandboxes-and.html",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 4 赞同 · 1 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-50766825",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Claude Coke: Would AI agents buy cocaine from the dark web?",
-      "desc": "技术社区讨论 · 6 赞同 · 4 条评论。",
-      "date": 1796418220000,
-      "url": "https://x.com/gaborhollbeck/status/2128920442702590252?a=VTPRSBuTs1AXvj9RhPQ&s=20",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 6 赞同 · 4 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-50766690",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Shkreli claims OpenAI revealed P=BQP algorithm, potential crypto security threat",
-      "desc": "技术社区讨论 · 12 赞同 · 5 条评论。",
-      "date": 1796417568000,
-      "url": "https://cryptobriefing.com/shkreli-claims-openai-revealed-pbqp-algorithm-potential-crypto-security-threat/",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 12 赞同 · 5 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-50766634",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Audit of 100 Show HN apps: 36% have /llms.txt, only 23% enforce DMARC",
-      "desc": "技术社区讨论 · 11 赞同 · 0 条评论。",
-      "date": 1796417300000,
-      "url": "https://zcoldwater.github.io/launch-audit-reports/indie-launch-benchmark-2026/",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 11 赞同 · 0 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-50766103",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Agentic Development Overdrive",
-      "desc": "技术社区讨论 · 2 赞同 · 0 条评论。",
-      "date": 1796414792000,
-      "url": "https://news.ycombinator.com/item?id=50766103",
-      "metric": "",
-      "titleZh": "代理开发超速",
-      "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
-      "translationStatus": "ready"
-    },
-    {
-      "id": "hn-50765872",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Show HN: Can AI agents secretly play chess?",
-      "desc": "技术社区讨论 · 6 赞同 · 2 条评论。",
-      "date": 1796413634000,
-      "url": "https://infotheorylab.github.io/Covert_Chess/",
-      "metric": "",
-      "titleZh": "Show HN：AI智能体可以秘密下棋吗？",
-      "descZh": "技术社区讨论 · 6 赞同 · 2 条评论。",
-      "translationStatus": "ready"
-    },
-    {
-      "id": "hn-50765610",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Claude Code with Agent OS: 1.7× verified fixes per dollar on SWE-bench Verified",
-      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "date": 1796412381000,
-      "url": "https://ekamyth.ai/blog/claude-code-on-swe-bench-with-agent-os",
-      "metric": "",
-      "titleZh": "带有 Agent OS 的 Claude Code：在 SWE-bench 上每美元可修复 1.7 倍经过验证的修复",
-      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
       "translationStatus": "ready"
     },
     {
@@ -812,12 +812,12 @@
       "type": "news",
       "source": "Hacker News",
       "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "desc": "技术社区讨论 · 404 赞同 · 105 条评论。",
+      "desc": "技术社区讨论 · 404 赞同 · 106 条评论。",
       "date": 1796329854000,
       "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
       "metric": "",
       "titleZh": "一台 RTX 4090 上未经修改的 748B DeepSeek-v4.1-Flash",
-      "descZh": "技术社区讨论 · 404 赞同 · 105 条评论。",
+      "descZh": "技术社区讨论 · 404 赞同 · 106 条评论。",
       "translationStatus": "ready"
     },
     {
@@ -844,6 +844,19 @@
       "metric": "",
       "titleZh": "DeepSeek AI系统性风险管理政策摘要 [pdf]",
       "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-50743994",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Why Slack needed a different retrieval approach when building AI assistant",
+      "desc": "技术社区讨论 · 4 赞同 · 0 条评论。",
+      "date": 1796296534000,
+      "url": "https://deepsense.ai/blog/from-classic-rag-to-agentic-rag-how-retrieval-architectures-evolve-in-production/",
+      "metric": "",
+      "titleZh": "为什么 Slack 在构建 AI 助手时需要不同的检索方法",
+      "descZh": "技术社区讨论 · 4 赞同 · 0 条评论。",
       "translationStatus": "ready"
     },
     {
@@ -907,9 +920,9 @@
       "date": 1796238000000,
       "url": "https://huggingface.co/papers/2612.04936",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "Copanion：迈向值得信赖的自主研究代理",
+      "descZh": "自主研究正在吸引越来越多的兴趣，在加速科学发现和人工智能研发方面取得了有希望的进展。然而，当前的系统可能会在局部探索中停滞不前，并产生幻觉或未经充分验证的发现。他们不断扩展的研究轨迹也使得",
+      "translationStatus": "ready"
     },
     {
       "id": "paper-2612.06280",
@@ -920,9 +933,9 @@
       "date": 1796238000000,
       "url": "https://huggingface.co/papers/2612.06280",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "IPE：视频逆向物理引擎",
+      "descZh": "我们提出了 IPE（逆物理引擎），这是一种前馈网络，可以直接从真实视频中恢复运动控制物理属性的像素对齐密集图，而无需为每个场景安装模拟器。虽然静态视觉提示仅将属性限制在合理的区间内，但可以精确定位其确切值",
+      "translationStatus": "ready"
     },
     {
       "id": "paper-2612.06207",
@@ -1453,9 +1466,9 @@
       "date": 1796065200000,
       "url": "https://huggingface.co/papers/2612.02599",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "ARC3D：完整且可分解的 3D 环境的代理重建",
+      "descZh": "重建户外驾驶场景需要将部分观察到的建筑物、车辆和街道物体组装成一个连贯的 3D 世界。我们提出了 ARC3D，其中 LLM 代理将多视图视频和 LiDAR 中的场景重建为完整的场景模型，其几何形状超出了可见范围",
+      "translationStatus": "ready"
     },
     {
       "id": "paper-2612.02533",
@@ -1510,6 +1523,19 @@
       "translationStatus": "ready"
     },
     {
+      "id": "hn-50701652",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Query tables with SQL, not embeddings, vectors can't count",
+      "desc": "技术社区讨论 · 4 赞同 · 0 条评论。",
+      "date": 1796055054000,
+      "url": "https://deepsense.ai/blog/from-classic-rag-to-agentic-rag-how-retrieval-architectures-evolve-in-production/",
+      "metric": "",
+      "titleZh": "用SQL查询表，而不是嵌入，向量无法计数",
+      "descZh": "技术社区讨论 · 4 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
       "id": "hn-50696846",
       "type": "news",
       "source": "Hacker News",
@@ -1520,19 +1546,6 @@
       "metric": "",
       "titleZh": "DeepSeek Harness 默认数据上传引发对 100 万美元加密货币盗窃的担忧",
       "descZh": "技术社区讨论 · 2 赞同 · 1 条评论。",
-      "translationStatus": "ready"
-    },
-    {
-      "id": "hn-50692907",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Run DeepSeek v4.1 1017 Flash(2-bit) on a single 80GB VRAM GPU at 100 tok/s",
-      "desc": "技术社区讨论 · 2 赞同 · 2 条评论。",
-      "date": 1795990690000,
-      "url": "https://github.com/Tensward/tensward/tree/main/examples/deepseek-v4.1-flash-h100",
-      "metric": "",
-      "titleZh": "在单个 80GB VRAM GPU 上以 100 tok/s 运行 DeepSeek v4.1 1017 Flash（2 位）",
-      "descZh": "技术社区讨论 · 2 赞同 · 2 条评论。",
       "translationStatus": "ready"
     },
     {
@@ -1585,19 +1598,6 @@
       "metric": "",
       "titleZh": "CodingDINO：学习用代理强化学习来表示我们所看到的代码",
       "descZh": "代表很重要。前沿法学硕士越来越多地通过编写和执行代码来解决复杂的任务，这就提出了如何在同一介质中表示视觉输入的问题。将图像和视频重建为可执行程序，使外观、几何形状和时间动态变得明确，从而产生构图",
-      "translationStatus": "ready"
-    },
-    {
-      "id": "hn-50690687",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Show HN: Flat fee inference limited by speed, not tokens",
-      "desc": "技术社区讨论 · 29 赞同 · 43 条评论。",
-      "date": 1795977317000,
-      "url": "https://wideband.dev/app?promo=HACKERNEWS",
-      "metric": "",
-      "titleZh": "Show HN：固定费用推断受速度而非代币限制",
-      "descZh": "技术社区讨论 · 29 赞同 · 43 条评论。",
       "translationStatus": "ready"
     },
     {
@@ -1661,9 +1661,9 @@
       "date": 1795201200000,
       "url": "https://huggingface.co/papers/2610.10703",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "透过眩光看：用于眼镜反射消除的多源基准和眼自适应像素平均流",
+      "descZh": "眼镜反射去除对于智能手机成像、视频会议和其他以面部为中心的视觉应用非常重要。这项任务具有挑战性，因为反射范围从轻微的光度污染到严重的眼部遮挡，需要选择性校正和合理的重建而不改变",
+      "translationStatus": "ready"
     },
     {
       "id": "paper-2611.25460",
