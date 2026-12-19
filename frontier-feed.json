@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T19:49:30+00:00",
+  "generatedAt": "2026-12-19T22:59:42+00:00",
   "sources": {
     "news": {
       "status": "snapshot",
-      "count": 71
+      "count": 72
     },
     "models": {
       "status": "snapshot",
@@ -15,18 +15,161 @@
       "count": 45
     },
     "opensource": {
-      "status": "stale",
+      "status": "snapshot",
       "count": 15
     }
   },
   "localization": {
     "language": "zh-CN",
     "status": "complete",
-    "ready": 181,
+    "ready": 182,
     "pending": 0,
     "notice": "新闻和论文为机器翻译；模型名称、项目名称与版本号保留原名。以原始来源为准。"
   },
   "items": [
+    {
+      "id": "hn-50970960",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Ask HN: Are we seeing a decline in em-dashes in AI generated text?",
+      "desc": "技术社区讨论 · 3 赞同 · 3 条评论。",
+      "date": 1797719503000,
+      "url": "https://news.ycombinator.com/item?id=50970960",
+      "metric": "",
+      "titleZh": "询问 HN：人工智能生成的文本中的破折号是否有所减少？",
+      "descZh": "技术社区讨论 · 3 赞同 · 3 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-50970844",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "What Brands Are Polluting Your Community?",
+      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "date": 1797718794000,
+      "url": "https://openlittermap.com/about",
+      "metric": "",
+      "titleZh": "哪些品牌正在污染您的社区？",
+      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-50970721",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Why AI Memory Should Keep Agent History Instead of Summarizing It Away",
+      "desc": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "date": 1797718040000,
+      "url": "https://memgraph.com/blog/why-ai-memory-should-keep-agent-history",
+      "metric": "",
+      "titleZh": "为什么人工智能内存应该保留代理历史而不是总结它",
+      "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-50970307",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Show HN: Addrbench, a Geocoder Benchmark",
+      "desc": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "date": 1797715206000,
+      "url": "https://github.com/andyfowler/addrbench",
+      "metric": "",
+      "titleZh": "Show HN：Addrbench，地理编码器基准",
+      "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-50970280",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "OpenAI business account *On Hold* – what causes it and how to prevent it?",
+      "desc": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "date": 1797715072000,
+      "url": "https://community.openai.com/t/chatgpt-business-standard-seat-stuck-on-hold-with-no-pending-change-or-hold-end-time/1396251",
+      "metric": "",
+      "titleZh": "OpenAI 企业帐户*暂停* – 是什么原因导致它以及如何防止它？",
+      "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-50970243",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "The Electron excuse shouldn't stay around in the LLMs era",
+      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "date": 1797714833000,
+      "url": "https://lr0.org/blog/p/electron/",
+      "metric": "",
+      "titleZh": "Electron 的借口不应该留在法学硕士时代",
+      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-50969812",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Scaling LLM Context Up to 10M Tokens with Latent Sparse Attention",
+      "desc": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "date": 1797712333000,
+      "url": "https://github.com/Prefrontal-AI/latent-sparse-attention",
+      "metric": "",
+      "titleZh": "利用潜在稀疏注意力将 LLM 上下文扩展至 10M 代币",
+      "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-50969626",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Show HN: GS-Base – high-performance data management tool with minimal footprint",
+      "desc": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "date": 1797711361000,
+      "url": "https://citadel5.com/gs-base.html",
+      "metric": "",
+      "titleZh": "显示 HN：GS-Base – 占用空间最小的高性能数据管理工具",
+      "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-50969602",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "OpenAI makes paying ChatGPT users upset",
+      "desc": "技术社区讨论 · 5 赞同 · 1 条评论。",
+      "date": 1797711200000,
+      "url": "https://old.reddit.com/r/ChatGPT/",
+      "metric": "",
+      "titleZh": "OpenAI 让付费 ChatGPT 用户感到不安",
+      "descZh": "技术社区讨论 · 5 赞同 · 1 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-50969600",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Show HN: VeriLine – SoC Approval and LLM gateway attestation for AI code",
+      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "date": 1797711195000,
+      "url": "https://veriline.org",
+      "metric": "",
+      "titleZh": "显示 HN：VeriLine – AI 代码的 SoC 批准和 LLM 网关认证",
+      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-50969546",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Running 510GB DeepSeek-v4.1-Flash at 11 Tok/S on a 32GB Intel Arc B70",
+      "desc": "技术社区讨论 · 2 赞同 · 1 条评论。",
+      "date": 1797710907000,
+      "url": "https://github.com/WaterBongo/b70-soft-mxfp4",
+      "metric": "",
+      "titleZh": "在 32GB Intel Arc B70 上以 11 Tok/S 运行 510GB DeepSeek-v4.1-Flash",
+      "descZh": "技术社区讨论 · 2 赞同 · 1 条评论。",
+      "translationStatus": "ready"
+    },
     {
       "id": "hn-50968983",
       "type": "news",
@@ -51,19 +194,6 @@
       "metric": "",
       "titleZh": "通过 Claude 和 DeepSeek，我的工作效率在 40 美元/月的代币预算下提高了四倍",
       "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "translationStatus": "ready"
-    },
-    {
-      "id": "hn-50968843",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "China cancels 'Dune: Part Three' screenings as costume designer cites Dalai Lama",
-      "desc": "技术社区讨论 · 2 赞同 · 0 条评论。",
-      "date": 1797707601000,
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/china-cancels-dune-part-three-screenings-1236780077/",
-      "metric": "",
-      "titleZh": "中国取消《沙丘：第三部分》放映，服装设计师引用达赖喇嘛的话",
-      "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
       "translationStatus": "ready"
     },
     {
@@ -97,12 +227,12 @@
       "type": "news",
       "source": "Hacker News",
       "title": "Show HN: Generate clip-art word posters from 2005",
-      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "desc": "技术社区讨论 · 5 赞同 · 0 条评论。",
       "date": 1797706239000,
       "url": "https://postermaker2000.com/",
       "metric": "",
       "titleZh": "Show HN：生成 2005 年的剪贴画文字海报",
-      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "descZh": "技术社区讨论 · 5 赞同 · 0 条评论。",
       "translationStatus": "ready"
     },
     {
@@ -110,12 +240,12 @@
       "type": "news",
       "source": "Hacker News",
       "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
-      "desc": "技术社区讨论 · 249 赞同 · 89 条评论。",
+      "desc": "技术社区讨论 · 872 赞同 · 297 条评论。",
       "date": 1797704970000,
       "url": "https://news.ycombinator.com/item?id=50968353",
       "metric": "",
       "titleZh": "告诉 HN：Opus 5.5 拒绝处理任何“与生物学相关”的代码",
-      "descZh": "技术社区讨论 · 249 赞同 · 89 条评论。",
+      "descZh": "技术社区讨论 · 872 赞同 · 297 条评论。",
       "translationStatus": "ready"
     },
     {
@@ -171,19 +301,6 @@
       "translationStatus": "ready"
     },
     {
-      "id": "hn-50967955",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Remember where you came from: Return addresses on Apple Silicon",
-      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "date": 1797702986000,
-      "url": "https://almamatertech.com/notes/return-addresses-on-apple-silicon/",
-      "metric": "",
-      "titleZh": "记住您来自哪里：Apple Silicon 上的返回地址",
-      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "translationStatus": "ready"
-    },
-    {
       "id": "hn-50967734",
       "type": "news",
       "source": "Hacker News",
@@ -227,12 +344,12 @@
       "type": "news",
       "source": "Hacker News",
       "title": "The security nightmare hiding inside OpenAI's Skydive",
-      "desc": "技术社区讨论 · 3 赞同 · 0 条评论。",
+      "desc": "技术社区讨论 · 4 赞同 · 0 条评论。",
       "date": 1797700390000,
       "url": "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare",
       "metric": "",
       "titleZh": "OpenAI Skydive 中隐藏的安全噩梦",
-      "descZh": "技术社区讨论 · 3 赞同 · 0 条评论。",
+      "descZh": "技术社区讨论 · 4 赞同 · 0 条评论。",
       "translationStatus": "ready"
     },
     {
@@ -253,25 +370,12 @@
       "type": "news",
       "source": "Hacker News",
       "title": "Google releases an open-source tool that reduces coding agent token usage",
-      "desc": "技术社区讨论 · 67 赞同 · 18 条评论。",
+      "desc": "技术社区讨论 · 85 赞同 · 23 条评论。",
       "date": 1797699496000,
       "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
       "metric": "",
       "titleZh": "谷歌发布了一款开源工具，可减少编码代理令牌的使用",
-      "descZh": "技术社区讨论 · 67 赞同 · 18 条评论。",
-      "translationStatus": "ready"
-    },
-    {
-      "id": "hn-50966946",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Alma Detects Key Ingredient for Life's Building Blocks in Titan's Atmosphere",
-      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "date": 1797698688000,
-      "url": "https://www.sci.news/astronomy/alma-methanimine-titan-15265.html",
-      "metric": "",
-      "titleZh": "阿尔玛在泰坦大气中检测到生命构建模块的关键成分",
-      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "descZh": "技术社区讨论 · 85 赞同 · 23 条评论。",
       "translationStatus": "ready"
     },
     {
@@ -343,13 +447,13 @@
       "id": "hn-50966500",
       "type": "news",
       "source": "Hacker News",
-      "title": "Linux in the Land of LLMs – Greg Kroah-Hartman",
-      "desc": "技术社区讨论 · 25 赞同 · 1 条评论。",
+      "title": "Linux in the Land of LLMs [video]",
+      "desc": "技术社区讨论 · 41 赞同 · 4 条评论。",
       "date": 1797696512000,
       "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
       "metric": "",
-      "titleZh": "法学硕士之地的 Linux – Greg Kroah-Hartman",
-      "descZh": "技术社区讨论 · 25 赞同 · 1 条评论。",
+      "titleZh": "法学硕士之地的 Linux [视频]",
+      "descZh": "技术社区讨论 · 41 赞同 · 4 条评论。",
       "translationStatus": "ready"
     },
     {
@@ -392,19 +496,6 @@
       "translationStatus": "ready"
     },
     {
-      "id": "hn-50965848",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "My Year of the Linux Desktop",
-      "desc": "技术社区讨论 · 4 赞同 · 0 条评论。",
-      "date": 1797693678000,
-      "url": "https://lambdaland.org/posts/2026-12-18-year-of-linux-desktop/",
-      "metric": "",
-      "titleZh": "我的 Linux 桌面之年",
-      "descZh": "技术社区讨论 · 4 赞同 · 0 条评论。",
-      "translationStatus": "ready"
-    },
-    {
       "id": "hn-50965404",
       "type": "news",
       "source": "Hacker News",
@@ -431,19 +522,6 @@
       "translationStatus": "ready"
     },
     {
-      "id": "hn-50965253",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Answering the Architecture Plain-Demic – CNN with Thomas Heatherwick [video]",
-      "desc": "技术社区讨论 · 1 赞同 · 1 条评论。",
-      "date": 1797690210000,
-      "url": "https://www.youtube.com/watch?v=wZNyaowITxc",
-      "metric": "",
-      "titleZh": "回答建筑平原流行病 – CNN 与 Thomas Heatherwick [视频]",
-      "descZh": "技术社区讨论 · 1 赞同 · 1 条评论。",
-      "translationStatus": "ready"
-    },
-    {
       "id": "hn-50965240",
       "type": "news",
       "source": "Hacker News",
@@ -454,19 +532,6 @@
       "metric": "",
       "titleZh": "Agentcheck：AI 代理可读网站的免费检查器",
       "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
-      "translationStatus": "ready"
-    },
-    {
-      "id": "hn-50965102",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Next Olmo: 72.6B MoE trained on 14T tokens in 17.8 days on 3,072 TPUs",
-      "desc": "技术社区讨论 · 3 赞同 · 1 条评论。",
-      "date": 1797689368000,
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus",
-      "metric": "",
-      "titleZh": "下一个 Olmo：72.6B MoE 在 17.8 天内在 3,072 个 TPU 上对 14T 代币进行了训练",
-      "descZh": "技术社区讨论 · 3 赞同 · 1 条评论。",
       "translationStatus": "ready"
     },
     {
@@ -496,29 +561,16 @@
       "translationStatus": "ready"
     },
     {
-      "id": "hn-50964855",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Show HN: Backups for selfhosted apps made easy",
-      "desc": "技术社区讨论 · 2 赞同 · 0 条评论。",
-      "date": 1797687564000,
-      "url": "https://github.com/BackMyStack/backmystack",
-      "metric": "",
-      "titleZh": "Show HN：自托管应用程序的备份变得简单",
-      "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
-      "translationStatus": "ready"
-    },
-    {
       "id": "hn-50964854",
       "type": "news",
       "source": "Hacker News",
       "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-      "desc": "技术社区讨论 · 295 赞同 · 190 条评论。",
+      "desc": "技术社区讨论 · 317 赞同 · 203 条评论。",
       "date": 1797687562000,
       "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
       "metric": "",
       "titleZh": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全",
-      "descZh": "技术社区讨论 · 295 赞同 · 190 条评论。",
+      "descZh": "技术社区讨论 · 317 赞同 · 203 条评论。",
       "translationStatus": "ready"
     },
     {
@@ -587,19 +639,6 @@
       "translationStatus": "ready"
     },
     {
-      "id": "hn-50964333",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Harbor – Open-Source MCP Gateway for Agentic AI and API Governance",
-      "desc": "技术社区讨论 · 2 赞同 · 0 条评论。",
-      "date": 1797682998000,
-      "url": "https://github.com/vijaydeepsinha/harbor",
-      "metric": "",
-      "titleZh": "Harbor – 用于代理 AI 和 API 治理的开源 MCP 网关",
-      "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
-      "translationStatus": "ready"
-    },
-    {
       "id": "hn-50964293",
       "type": "news",
       "source": "Hacker News",
@@ -626,16 +665,68 @@
       "translationStatus": "ready"
     },
     {
+      "id": "hn-50963578",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "The flow, not the headline: point-in-time LLM sentiment and crypto returns",
+      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "date": 1797675236000,
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7669918",
+      "metric": "",
+      "titleZh": "流程，而不是标题：LLM 时间点情绪和加密货币回报",
+      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-50963575",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Show HN: Breach – a social media platform for humpback whales",
+      "desc": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "date": 1797675207000,
+      "url": "https://breach.blue",
+      "metric": "",
+      "titleZh": "Show HN：Breach——座头鲸的社交媒体平台",
+      "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-50963481",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Show HN: Synapse-1 - 28B LLM in 96MB flat O(1) working memory",
+      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "date": 1797674135000,
+      "url": "https://huggingface.co/SYEDSHAAZ/Synapse-1-28B",
+      "metric": "",
+      "titleZh": "显示 HN：Synapse-1 - 96MB Flat O(1) 工作内存中的 28B LLM",
+      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-50962878",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Ask HN: LLM are quite good at producing short technical \"war stories\" fiction",
+      "desc": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "date": 1797668054000,
+      "url": "https://news.ycombinator.com/item?id=50962878",
+      "metric": "",
+      "titleZh": "问 HN：法学硕士非常擅长制作简短的技术“战争故事”小说",
+      "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
       "id": "hn-50961743",
       "type": "news",
       "source": "Hacker News",
       "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
-      "desc": "技术社区讨论 · 350 赞同 · 180 条评论。",
+      "desc": "技术社区讨论 · 355 赞同 · 184 条评论。",
       "date": 1797657430000,
       "url": "https://opendingo.com/research/2026-11-popular-websites",
       "metric": "",
       "titleZh": "“全部拒绝”并没有停止对点击有效的热门网站进行跟踪",
-      "descZh": "技术社区讨论 · 350 赞同 · 180 条评论。",
+      "descZh": "技术社区讨论 · 355 赞同 · 184 条评论。",
       "translationStatus": "ready"
     },
     {
@@ -662,71 +753,6 @@
       "metric": "",
       "titleZh": "ChatGPT 的 Skydive 语音控制现已在 Windows 上提供",
       "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "translationStatus": "ready"
-    },
-    {
-      "id": "hn-50959704",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "OpenAI is hiring 'Blade Runners' to hunt down rogue AI",
-      "desc": "技术社区讨论 · 5 赞同 · 2 条评论。",
-      "date": 1797640381000,
-      "url": "https://www.machinesociety.ai/p/openai-is-hiring-blade-runners-to",
-      "metric": "",
-      "titleZh": "OpenAI 正在聘请“银翼杀手”来追捕流氓人工智能",
-      "descZh": "技术社区讨论 · 5 赞同 · 2 条评论。",
-      "translationStatus": "ready"
-    },
-    {
-      "id": "hn-50959690",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "OpenAI finds researchers often can't tell what its Codex agents decided",
-      "desc": "技术社区讨论 · 3 赞同 · 1 条评论。",
-      "date": 1797640275000,
-      "url": "https://mlq.ai/news/openai-finds-researchers-often-cant-tell-what-its-codex-agents-decided/",
-      "metric": "",
-      "titleZh": "OpenAI 发现研究人员常常无法说出其 Codex 代理的决定",
-      "descZh": "技术社区讨论 · 3 赞同 · 1 条评论。",
-      "translationStatus": "ready"
-    },
-    {
-      "id": "hn-50958706",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "OpenAI Marketing Plugin",
-      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "date": 1797635245000,
-      "url": "https://openai.com/index/market-beyond-your-means/",
-      "metric": "",
-      "titleZh": "OpenAI 营销插件",
-      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "translationStatus": "ready"
-    },
-    {
-      "id": "hn-50958342",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "From better models to faster inference with Etched",
-      "desc": "技术社区讨论 · 3 赞同 · 0 条评论。",
-      "date": 1797633228000,
-      "url": "https://openai.com/index/faster-inference-with-etched/",
-      "metric": "",
-      "titleZh": "使用 Etched 从更好的模型到更快的推理",
-      "descZh": "技术社区讨论 · 3 赞同 · 0 条评论。",
-      "translationStatus": "ready"
-    },
-    {
-      "id": "hn-50957838",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Show HN: Assert – A new way to review software",
-      "desc": "技术社区讨论 · 11 赞同 · 11 条评论。",
-      "date": 1797630681000,
-      "url": "https://news.ycombinator.com/item?id=50957838",
-      "metric": "",
-      "titleZh": "Show HN：Assert – 审查软件的新方法",
-      "descZh": "技术社区讨论 · 11 赞同 · 11 条评论。",
       "translationStatus": "ready"
     },
     {
@@ -1442,19 +1468,6 @@
       "metric": "",
       "titleZh": "替补：通过基于参考的早期审核和升级修复，实现文本到图像生成的免培训 IP 保护",
       "descZh": "我们提出了 Understudy，这是一种免训练的方法，可以防止文本到图像模型生成受保护的 IP（例如受版权保护的字符），同时保留用户请求的其余部分和与 IP 无关的输出。我们识别饱和提示，它为几乎每个种子生成 IP，无论它们是否命名（nam",
-      "translationStatus": "ready"
-    },
-    {
-      "id": "hn-50915266",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "DeepSeek v4.1 Flash 1214 scores 41 on the Artificial Analysis Intelligence Index",
-      "desc": "技术社区讨论 · 11 赞同 · 4 条评论。",
-      "date": 1797398493000,
-      "url": "https://twitter.com/ArtificialAnlys/status/2132946759966224819",
-      "metric": "",
-      "titleZh": "DeepSeek v4.1 Flash 1214 在人工智能分析指数上得分 41",
-      "descZh": "技术社区讨论 · 11 赞同 · 4 条评论。",
       "translationStatus": "ready"
     },
     {
