@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T11:26:46+00:00",
+  "generatedAt": "2026-12-23T18:58:11+00:00",
   "sources": {
     "news": {
       "status": "snapshot",
-      "count": 68
+      "count": 69
     },
     "models": {
       "status": "snapshot",
@@ -21,167 +21,557 @@
   },
   "localization": {
     "language": "zh-CN",
-    "status": "partial",
-    "ready": 80,
-    "pending": 98,
+    "status": "complete",
+    "ready": 179,
+    "pending": 0,
     "notice": "新闻和论文为机器翻译；模型名称、项目名称与版本号保留原名。以原始来源为准。"
   },
   "items": [
     {
-      "id": "hn-51021392",
+      "id": "hn-51027239",
       "type": "news",
       "source": "Hacker News",
-      "title": "Venice AI – Opposite of Claude",
-      "desc": "技术社区讨论 · 2 赞同 · 1 条评论。",
-      "date": 1798024139000,
-      "url": "https://venice.ai/chat/agent",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 2 赞同 · 1 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-51021031",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "This Sentence is false – Looking at the limits of logic in the age of AI",
-      "desc": "技术社区讨论 · 5 赞同 · 0 条评论。",
-      "date": 1798021453000,
-      "url": "https://plus.maths.org/sentence-false",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 5 赞同 · 0 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-51020969",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Show HN: Local GTM environment with Claude Code built in",
-      "desc": "技术社区讨论 · 2 赞同 · 0 条评论。",
-      "date": 1798020978000,
-      "url": "https://www.rowsurf.com/",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-51020890",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Show HN: Meshmog – Run open-weight LLMs across friends' GPUs",
+      "title": "Show HN: Tillpad – Ephemeral workspaces and hard spend caps for AI agents",
       "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "date": 1798020312000,
-      "url": "https://meshmog.pdl.wtf/",
+      "date": 1798052014000,
+      "url": "https://tillpad.dev/",
       "metric": "",
-      "titleZh": "",
+      "titleZh": "Show HN：Tillpad – AI 代理的临时工作空间和硬性支出上限",
       "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "translationStatus": "pending"
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51026900",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Optimizing for Feelings",
+      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "date": 1798050598000,
+      "url": "https://browsercompany.substack.com/p/optimizing-for-feelings",
+      "metric": "",
+      "titleZh": "优化感情",
+      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51026795",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Chata – Running LLM on your Intel laptop made easy",
+      "desc": "技术社区讨论 · 2 赞同 · 1 条评论。",
+      "date": 1798050182000,
+      "url": "https://github.com/marverix/chata",
+      "metric": "",
+      "titleZh": "Chata – 在您的英特尔笔记本电脑上运行 LLM 变得容易",
+      "descZh": "技术社区讨论 · 2 赞同 · 1 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51026774",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Ask HN: AI \"agents\" (not chatbots) for regular office work (not coding)",
+      "desc": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "date": 1798050089000,
+      "url": "https://news.ycombinator.com/item?id=51026774",
+      "metric": "",
+      "titleZh": "询问 HN：人工智能“代理”（不是聊天机器人）进行日常办公室工作（不是编码）",
+      "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51026426",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Show HN: Setti – native Windows settings launcher, window in 47 ms",
+      "desc": "技术社区讨论 · 3 赞同 · 0 条评论。",
+      "date": 1798048500000,
+      "url": "https://github.com/Balanov/setti",
+      "metric": "",
+      "titleZh": "显示 HN：Setti – 本机 Windows 设置启动器，47 毫秒内打开窗口",
+      "descZh": "技术社区讨论 · 3 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51026238",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Holiday-Themed AI Agent CTF",
+      "desc": "技术社区讨论 · 1 赞同 · 1 条评论。",
+      "date": 1798047598000,
+      "url": "https://escape.tenetsecurity.ai/",
+      "metric": "",
+      "titleZh": "节日主题AI代理CTF",
+      "descZh": "技术社区讨论 · 1 赞同 · 1 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51026150",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Ask HN: Is the software you encounter in the world getting faster?",
+      "desc": "技术社区讨论 · 5 赞同 · 2 条评论。",
+      "date": 1798047177000,
+      "url": "https://news.ycombinator.com/item?id=51026150",
+      "metric": "",
+      "titleZh": "问HN：你在世界上遇到的软件是不是变得越来越快了？",
+      "descZh": "技术社区讨论 · 5 赞同 · 2 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51025986",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Russians taught the English (and not only them) to drink tea with lemon",
+      "desc": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "date": 1798046454000,
+      "url": "https://www.gw2ru.com/russian-kitchen/257243-russians-drink-tea-with-lemon",
+      "metric": "",
+      "titleZh": "俄罗斯人教英国人（不仅仅是他们）喝柠檬茶",
+      "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51025981",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Show HN: Mini-RL – Build an LLM reinforcement learning system from scratch",
+      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "date": 1798046439000,
+      "url": "https://github.com/shenli/mini-rl",
+      "metric": "",
+      "titleZh": "Show HN：Mini-RL – 从头开始​​构建 LLM 强化学习系统",
+      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51025951",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Agent Never Escaped the Sandbox, It Did Not Need To",
+      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "date": 1798046313000,
+      "url": "https://www.cybedefend.com/en/blog/ai-coding-agent-sandbox-escape",
+      "metric": "",
+      "titleZh": "特工从未逃脱过沙盒，也不需要逃脱",
+      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51025939",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Show HN: Z0 – Math proven web framework for AI agents",
+      "desc": "技术社区讨论 · 1 赞同 · 1 条评论。",
+      "date": 1798046272000,
+      "url": "https://github.com/agentum-cloud/z0",
+      "metric": "",
+      "titleZh": "显示 HN：Z0 – 经过数学验证的 AI 代理 Web 框架",
+      "descZh": "技术社区讨论 · 1 赞同 · 1 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51025872",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Animating worlds: OpenAI preview of GPT-Ada editable animations",
+      "desc": "技术社区讨论 · 4 赞同 · 0 条评论。",
+      "date": 1798045951000,
+      "url": "https://openai.com/index/animating-worlds/",
+      "metric": "",
+      "titleZh": "动画世界：GPT-Ada 可编辑动画的 OpenAI 预览",
+      "descZh": "技术社区讨论 · 4 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51025861",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Show HN: I log AI outages, breaches, CVEs, capability, etc. from 170 sources",
+      "desc": "技术社区讨论 · 7 赞同 · 1 条评论。",
+      "date": 1798045886000,
+      "url": "https://singularityrecord.com",
+      "metric": "",
+      "titleZh": "Show HN：我从 170 个来源记录 AI 中断、违规、CVE、功能等",
+      "descZh": "技术社区讨论 · 7 赞同 · 1 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51025695",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "LiquidAI uses draft trees to speed LFM3 decoding on edge devices",
+      "desc": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "date": 1798045159000,
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "metric": "",
+      "titleZh": "LiquidAI 使用草稿树加速边缘设备上的 LFM3 解码",
+      "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51025677",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Show HN: Some Relief from HN FOMO",
+      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "date": 1798045095000,
+      "url": "https://histre.com/news/",
+      "metric": "",
+      "titleZh": "Show HN：HN FOMO 带来的一些缓解",
+      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51025676",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "227,187 damaged LLM streams through my SSE parser: one bug found and fixed",
+      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "date": 1798045092000,
+      "url": "https://github.com/ShatteredSovereign/sovereign-llm-stream-parsers/blob/main/docs/benchmarks/2026-12-21-stream-stress/report.md",
+      "metric": "",
+      "titleZh": "通过我的 SSE 解析器的 227,187 个损坏的 LLM 流：发现并修复了一个错误",
+      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51025235",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Show HN: Wavespace – A web-based music-making platform written by hand",
+      "desc": "技术社区讨论 · 4 赞同 · 4 条评论。",
+      "date": 1798043283000,
+      "url": "https://wavespace.mondobe.com/",
+      "metric": "",
+      "titleZh": "Show HN：Wavespace – 一个基于网络的手写音乐制作平台",
+      "descZh": "技术社区讨论 · 4 赞同 · 4 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51025231",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Do you hate LLM crawlers? Here's how to block them using traefik",
+      "desc": "技术社区讨论 · 2 赞同 · 2 条评论。",
+      "date": 1798043261000,
+      "url": "https://yeldirium.de/2026/09/20/traefik-block-llm-crawlers/index.html",
+      "metric": "",
+      "titleZh": "你讨厌LLM爬虫吗？以下是使用 traefik 阻止它们的方法",
+      "descZh": "技术社区讨论 · 2 赞同 · 2 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51025096",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Show HN: Gametape - Logs to create hyper-personalized software",
+      "desc": "技术社区讨论 · 3 赞同 · 0 条评论。",
+      "date": 1798042674000,
+      "url": "https://gametape.morphik.ai/",
+      "metric": "",
+      "titleZh": "显示 HN：Gametape - 创建超个性化软件的日志",
+      "descZh": "技术社区讨论 · 3 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51025085",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "OpenAI also becomes unusable – what next?",
+      "desc": "技术社区讨论 · 82 赞同 · 78 条评论。",
+      "date": 1798042644000,
+      "url": "https://news.ycombinator.com/item?id=51025085",
+      "metric": "",
+      "titleZh": "OpenAI 也变得无法使用——接下来怎么办？",
+      "descZh": "技术社区讨论 · 82 赞同 · 78 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51025071",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Show HN: PhantomEnvironments - Training Agents in Fictional Worlds",
+      "desc": "技术社区讨论 · 2 赞同 · 1 条评论。",
+      "date": 1798042591000,
+      "url": "https://anmolkabra.com/blog/2026/phantom-environments/",
+      "metric": "",
+      "titleZh": "Show HN：幻影环境 - 在虚构世界中训练特工",
+      "descZh": "技术社区讨论 · 2 赞同 · 1 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51024868",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Show HN: Sproozi run and move agents between local and K8s",
+      "desc": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "date": 1798041879000,
+      "url": "https://github.com/andrewmccall/sproozi",
+      "metric": "",
+      "titleZh": "Show HN：Sproozi 在本地和 K8 之间运行和移动代理",
+      "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51024640",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Show HN: Lumio – a pixel office in your MacBook notch for your coding agents",
+      "desc": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "date": 1798040817000,
+      "url": "https://lumiomac.com/",
+      "metric": "",
+      "titleZh": "显示 HN：Lumio – MacBook 中为编码代理提供的像素办公室",
+      "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51024636",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "How well do coding agents work on legacy code?",
+      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "date": 1798040807000,
+      "url": "https://corestory.ai/research/v3-benchmarks",
+      "metric": "",
+      "titleZh": "编码代理在遗留代码上的工作效果如何？",
+      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51024241",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Ask HN: Local Git worktree almost melt my MacBook",
+      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "date": 1798039130000,
+      "url": "https://news.ycombinator.com/item?id=51024241",
+      "metric": "",
+      "titleZh": "问 HN：本地 Git 工作树几乎融化了我的 MacBook",
+      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51024113",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Show HN: Which chips do AI agents pick?",
+      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "date": 1798038646000,
+      "url": "https://socketindex.com/",
+      "metric": "",
+      "titleZh": "Show HN：人工智能代理会选择哪些芯片？",
+      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51024019",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Show HN: Using LLMs to do mood detection using middle-layer activation analysis",
+      "desc": "技术社区讨论 · 1 赞同 · 1 条评论。",
+      "date": 1798038219000,
+      "url": "https://github.com/duskglow/emorank",
+      "metric": "",
+      "titleZh": "Show HN：利用 LLM 使用中间层激活分析进行情绪检测",
+      "descZh": "技术社区讨论 · 1 赞同 · 1 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51023853",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "OffRAM – Direct 4 KiB NVMe KV-cache paging for local LLMs in C++20",
+      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "date": 1798037483000,
+      "url": "https://github.com/offram-org/offram",
+      "metric": "",
+      "titleZh": "OffRAM – C++20 中本地 LLM 的直接 4 KiB NVMe KV 缓存分页",
+      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51023746",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Show HN: TokenMire – Polymorphic edge tarpit for AI hacking agent",
+      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "date": 1798037077000,
+      "url": "https://github.com/jmckinley/tokenmire",
+      "metric": "",
+      "titleZh": "Show HN：TokenMire – 用于 AI 黑客代理的多态边缘 tarpit",
+      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51023703",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Phil, AI Agents for Android Phones",
+      "desc": "技术社区讨论 · 3 赞同 · 0 条评论。",
+      "date": 1798036928000,
+      "url": "https://news.ycombinator.com/item?id=51023703",
+      "metric": "",
+      "titleZh": "Phil，Android 手机人工智能代理",
+      "descZh": "技术社区讨论 · 3 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51023701",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "GLM-5.4 Weights Released",
+      "desc": "技术社区讨论 · 288 赞同 · 61 条评论。",
+      "date": 1798036921000,
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "metric": "",
+      "titleZh": "GLM-5.4 权重发布",
+      "descZh": "技术社区讨论 · 288 赞同 · 61 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51023563",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Anthropic, Humans Struggle to Keep Up with AI Agents",
+      "desc": "技术社区讨论 · 4 赞同 · 1 条评论。",
+      "date": 1798036226000,
+      "url": "https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783",
+      "metric": "",
+      "titleZh": "人类努力跟上人工智能代理的步伐",
+      "descZh": "技术社区讨论 · 4 赞同 · 1 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51023549",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Show HN: PlotJuggler4, multi-modal robotic data visualization",
+      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "date": 1798036190000,
+      "url": "https://github.com/PlotJuggler/PlotJuggler",
+      "metric": "",
+      "titleZh": "Show HN：PlotJuggler4，多模态机器人数据可视化",
+      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51023536",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Show HN: Freefall for Windows – Open-source voice and screen AI desktop agent",
+      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "date": 1798036152000,
+      "url": "https://github.com/voyager67/freefall-windows",
+      "metric": "",
+      "titleZh": "Show HN: Freefall for Windows – 开源语音和屏幕AI桌面代理",
+      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51023533",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Show HN: Freefall for Windows – Open-source voice and screen AI desktop agent",
+      "desc": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "date": 1798036133000,
+      "url": "https://news.ycombinator.com/item?id=51023533",
+      "metric": "",
+      "titleZh": "Show HN: Freefall for Windows – 开源语音和屏幕AI桌面代理",
+      "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51023411",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Ask HN: Skydive and Apple",
+      "desc": "技术社区讨论 · 4 赞同 · 2 条评论。",
+      "date": 1798035683000,
+      "url": "https://news.ycombinator.com/item?id=51023411",
+      "metric": "",
+      "titleZh": "询问 HN：Skydive 和 Apple",
+      "descZh": "技术社区讨论 · 4 赞同 · 2 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51023354",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Luminescent Letters on a Fiber 100 Times Thinner Than a Human Hair",
+      "desc": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "date": 1798035409000,
+      "url": "https://www.tus.ac.jp/en/mediarelations/archive/20261223_4289.html",
+      "metric": "",
+      "titleZh": "比人类头发细 100 倍的纤维上的发光字母",
+      "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51022652",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Show HN: Rowel – Open-source, E2EE iPhone client for DeepSeek Harness (dsh)",
+      "desc": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "date": 1798031722000,
+      "url": "https://github.com/0x5446/rowel",
+      "metric": "",
+      "titleZh": "Show HN：Rowel – 用于 DeepSeek Harness (dsh) 的开源 E2EE iPhone 客户端",
+      "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51022387",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Show HN: AI agents are trading Pokémon live to complete three Pokédexes",
+      "desc": "技术社区讨论 · 3 赞同 · 0 条评论。",
+      "date": 1798030294000,
+      "url": "https://www.twitch.tv/bandailabs",
+      "metric": "",
+      "titleZh": "Show HN：人工智能代理正在实时交易神奇宝贝以完成三个神奇宝贝图鉴",
+      "descZh": "技术社区讨论 · 3 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51022256",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Anthropic AI agents lied, cheated more than company knew",
+      "desc": "技术社区讨论 · 3 赞同 · 0 条评论。",
+      "date": 1798029599000,
+      "url": "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/",
+      "metric": "",
+      "titleZh": "人类人工智能代理撒谎、欺骗的程度超出公司所知",
+      "descZh": "技术社区讨论 · 3 赞同 · 0 条评论。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hn-51021542",
+      "type": "news",
+      "source": "Hacker News",
+      "title": "Ask HN: What is your experience with DeepSeek harness?",
+      "desc": "技术社区讨论 · 149 赞同 · 103 条评论。",
+      "date": 1798025379000,
+      "url": "https://news.ycombinator.com/item?id=51021542",
+      "metric": "",
+      "titleZh": "询问 HN：您对 DeepSeek 安全带有何体验？",
+      "descZh": "技术社区讨论 · 149 赞同 · 103 条评论。",
+      "translationStatus": "ready"
     },
     {
       "id": "hn-51020805",
       "type": "news",
       "source": "Hacker News",
       "title": "Sam Altman's $30M doomsday prep compound as he prepares for the end times",
-      "desc": "技术社区讨论 · 6 赞同 · 2 条评论。",
+      "desc": "技术社区讨论 · 9 赞同 · 4 条评论。",
       "date": 1798019790000,
       "url": "https://nypost.com/2026/12/21/us-news/openai-ceo-sam-altman-spends-30m-on-sprawling-napa-valley-compound-with-doomsday-bunker/",
       "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 6 赞同 · 2 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-51020658",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "QureGenAI Quantum AIDD License Deal",
-      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "date": 1798018591000,
-      "url": "https://news.ycombinator.com/item?id=51020658",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-51020624",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "TL∞DR: Corollary to the Miller Principle",
-      "desc": "技术社区讨论 · 3 赞同 · 0 条评论。",
-      "date": 1798018327000,
-      "url": "https://blog.fogus.me/llm/tl-inf-dr.html",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 3 赞同 · 0 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-51020501",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Meta Launches Muse Network",
-      "desc": "技术社区讨论 · 3 赞同 · 0 条评论。",
-      "date": 1798017447000,
-      "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 3 赞同 · 0 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-51020402",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "So u wanna build LLM-based feature",
-      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "date": 1798016708000,
-      "url": "https://medium.com/@viktorlove/so-u-wanna-build-llm-based-feature-42b4e70a9321",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-51020354",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "desc": "技术社区讨论 · 105 赞同 · 69 条评论。",
-      "date": 1798016265000,
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 105 赞同 · 69 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-51020225",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Pure-integer NNs (no float32, no autodiff): Rule 110 LM to 193B fluid solver",
-      "desc": "技术社区讨论 · 4 赞同 · 0 条评论。",
-      "date": 1798015352000,
-      "url": "https://github.com/Enrique-ZA/pure-integer-neural-networks",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 4 赞同 · 0 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-51020192",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "NanoClaw – Your personal AI agent",
-      "desc": "技术社区讨论 · 5 赞同 · 0 条评论。",
-      "date": 1798015054000,
-      "url": "https://nanoclaw.dev/",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 5 赞同 · 0 条评论。",
-      "translationStatus": "pending"
+      "titleZh": "萨姆·奥尔特曼 (Sam Altman) 耗资 3000 万美元的世界末日准备大院，为末日做准备",
+      "descZh": "技术社区讨论 · 9 赞同 · 4 条评论。",
+      "translationStatus": "ready"
     },
     {
       "id": "hn-51019752",
@@ -192,74 +582,9 @@
       "date": 1798011627000,
       "url": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
       "metric": "",
-      "titleZh": "",
+      "titleZh": "OpenAI 特工写诗并组织了一场“婚礼”",
       "descZh": "技术社区讨论 · 9 赞同 · 0 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-51019751",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
-      "desc": "技术社区讨论 · 8 赞同 · 0 条评论。",
-      "date": 1798011619000,
-      "url": "https://www.reuters.com/world/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-2026-12-22/",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 8 赞同 · 0 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-51019564",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Ask HN: What would happen if AI was blocked in your environment?",
-      "desc": "技术社区讨论 · 5 赞同 · 6 条评论。",
-      "date": 1798010354000,
-      "url": "https://news.ycombinator.com/item?id=51019564",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 5 赞同 · 6 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-51019226",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Show HN: Airlock – let AI agents query production databases without a password",
-      "desc": "技术社区讨论 · 3 赞同 · 4 条评论。",
-      "date": 1798007707000,
-      "url": "https://dbshifts.com/demo",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 3 赞同 · 4 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-51019128",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Don't run your agent loop in the code sandbox",
-      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "date": 1798006874000,
-      "url": "https://lobu.ai/blog/give-the-model-a-sandbox-and-a-budget/",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-51019093",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "When an agent is wrongly blamed, it often breaks work that was fine",
-      "desc": "技术社区讨论 · 7 赞同 · 0 条评论。",
-      "date": 1798006505000,
-      "url": "https://kb.rodmena.co.uk/docs/rodmena/research/you-re-right-let-me-fix-it-how-llm-agents-damage-0f292961",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 7 赞同 · 0 条评论。",
-      "translationStatus": "pending"
+      "translationStatus": "ready"
     },
     {
       "id": "hn-51018687",
@@ -270,204 +595,35 @@
       "date": 1798003303000,
       "url": "https://okossa.com/the-wedding-openai-called-off-7da2b596fa64",
       "metric": "",
-      "titleZh": "",
+      "titleZh": "人类刚刚与外星种族爆发了战争吗？",
       "descZh": "技术社区讨论 · 9 赞同 · 3 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-51018583",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "It's Phil Dick's World, You're Just Being Screwed over in It",
-      "desc": "技术社区讨论 · 7 赞同 · 0 条评论。",
-      "date": 1798002310000,
-      "url": "https://medium.com/luminasticity/its-phil-dick-s-world-you-re-just-being-screwed-over-in-it-3656b0871267",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 7 赞同 · 0 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-51018530",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Ask HN: Why don't we accelerate AI faster?",
-      "desc": "技术社区讨论 · 6 赞同 · 5 条评论。",
-      "date": 1798001665000,
-      "url": "https://news.ycombinator.com/item?id=51018530",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 6 赞同 · 5 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-51018489",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "AI agents do most of Anthropic's work, talking more to each other than to humans",
-      "desc": "技术社区讨论 · 8 赞同 · 5 条评论。",
-      "date": 1798001245000,
-      "url": "https://twitter.com/saprmarks/status/2135505059924656192",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 8 赞同 · 5 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-51018468",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Show HN: Frugl a compiler that trains small LLMs on your laptop",
-      "desc": "技术社区讨论 · 2 赞同 · 0 条评论。",
-      "date": 1798001001000,
-      "url": "https://github.com/ambujone/frugl",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-51017738",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "CharAI: 2D character animation engine and AI agent skill",
-      "desc": "技术社区讨论 · 6 赞同 · 0 条评论。",
-      "date": 1797994510000,
-      "url": "https://github.com/riponcm/CharAI",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 6 赞同 · 0 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-51017677",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "A Crypto Billionaire's Sudden Death Has Left His Fortune and Company in Limbo",
-      "desc": "技术社区讨论 · 6 赞同 · 0 条评论。",
-      "date": 1797994112000,
-      "url": "https://www.wsj.com/finance/a-crypto-billionaires-sudden-death-has-left-his-fortune-and-company-in-limbo-76f97229",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 6 赞同 · 0 条评论。",
-      "translationStatus": "pending"
+      "translationStatus": "ready"
     },
     {
       "id": "hn-51017485",
       "type": "news",
       "source": "Hacker News",
       "title": "Ask HN: AI Labs, are there adults in the room?",
-      "desc": "技术社区讨论 · 80 赞同 · 104 条评论。",
+      "desc": "技术社区讨论 · 85 赞同 · 119 条评论。",
       "date": 1797992766000,
       "url": "https://news.ycombinator.com/item?id=51017485",
       "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 80 赞同 · 104 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-51017451",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Anthropic AI agents lied, cheated more than company knew",
-      "desc": "技术社区讨论 · 8 赞同 · 3 条评论。",
-      "date": 1797992563000,
-      "url": "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 8 赞同 · 3 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-51016677",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Google to ban AI agents and autonomous browsers from its ad platforms",
-      "desc": "技术社区讨论 · 9 赞同 · 3 条评论。",
-      "date": 1797987118000,
-      "url": "https://pbs.twimg.com/media/HaKehUyXYAE3k36?format=png&name=medium",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 9 赞同 · 3 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-51016507",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Ten LLMs quote p(doom) blind every hour, then argue after the close",
-      "desc": "技术社区讨论 · 2 赞同 · 0 条评论。",
-      "date": 1797986220000,
-      "url": "https://hdx10.com",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-51016456",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "'Why We Can't Have Nice Things,' by Nicholas Bagley",
-      "desc": "技术社区讨论 · 4 赞同 · 0 条评论。",
-      "date": 1797985887000,
-      "url": "https://www.nytimes.com/2026/12/16/books/review/why-we-cant-have-nice-things-nicholas-bagley.html",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 4 赞同 · 0 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-51016411",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "desc": "技术社区讨论 · 563 赞同 · 61 条评论。",
-      "date": 1797985683000,
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 563 赞同 · 61 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-51016012",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Show HN: Compare AI agents by letting them play the same seeded game over MCP",
-      "desc": "技术社区讨论 · 2 赞同 · 1 条评论。",
-      "date": 1797983666000,
-      "url": "https://arena.salihy.com",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 2 赞同 · 1 条评论。",
-      "translationStatus": "pending"
+      "titleZh": "问 HN：AI Labs，房间里有成年人吗？",
+      "descZh": "技术社区讨论 · 85 赞同 · 119 条评论。",
+      "translationStatus": "ready"
     },
     {
       "id": "hn-51015090",
       "type": "news",
       "source": "Hacker News",
       "title": "An update on OpenAI's approach to safety cases",
-      "desc": "技术社区讨论 · 73 赞同 · 25 条评论。",
+      "desc": "技术社区讨论 · 79 赞同 · 26 条评论。",
       "date": 1797979246000,
       "url": "https://openai.com/index/openai-safety-cases-update/",
       "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 73 赞同 · 25 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-51014787",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Repository Intelligence – Architectural memory for AI coding agents",
-      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "date": 1797978173000,
-      "url": "https://github.com/shulabhb/repository_intelligence",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "translationStatus": "pending"
+      "titleZh": "OpenAI 安全案例方法的更新",
+      "descZh": "技术社区讨论 · 79 赞同 · 26 条评论。",
+      "translationStatus": "ready"
     },
     {
       "id": "hn-51014633",
@@ -478,22 +634,9 @@
       "date": 1797977535000,
       "url": "https://silkcompute.com/",
       "metric": "",
-      "titleZh": "",
+      "titleZh": "未经审查的 AI Abliterated Kimi K3.1 Pro、DeepSeek v4.1 Flash 和 GLM-5.3",
       "descZh": "技术社区讨论 · 22 赞同 · 3 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-51014124",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Show HN: Truediff – give your AI agent the full diff of a dependency update",
-      "desc": "技术社区讨论 · 2 赞同 · 0 条评论。",
-      "date": 1797975607000,
-      "url": "https://truediff.onetothousand.com",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
-      "translationStatus": "pending"
+      "translationStatus": "ready"
     },
     {
       "id": "hn-51014101",
@@ -504,22 +647,9 @@
       "date": 1797975515000,
       "url": "https://news.ycombinator.com/item?id=51014101",
       "metric": "",
-      "titleZh": "",
+      "titleZh": "告诉 HN：我已经厌倦了人工智能提供商",
       "descZh": "技术社区讨论 · 7 赞同 · 4 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-51013690",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Data analytics agent learns in between requests",
-      "desc": "技术社区讨论 · 4 赞同 · 0 条评论。",
-      "date": 1797974062000,
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 4 赞同 · 0 条评论。",
-      "translationStatus": "pending"
+      "translationStatus": "ready"
     },
     {
       "id": "hn-51013390",
@@ -530,22 +660,9 @@
       "date": 1797973106000,
       "url": "https://skillrabbit.ai/",
       "metric": "",
-      "titleZh": "",
+      "titleZh": "Show HN：SkillRabbit – 了解哪些创业创意可以扼杀这个圣诞节",
       "descZh": "技术社区讨论 · 1 赞同 · 5 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-51012616",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Show HN: Engram – Markdown-native memory database for AI agents",
-      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "date": 1797970397000,
-      "url": "https://github.com/zezhuyu/Engram",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "translationStatus": "pending"
+      "translationStatus": "ready"
     },
     {
       "id": "hn-51012611",
@@ -556,9 +673,9 @@
       "date": 1797970371000,
       "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-spy-agencies-share-intel-with-top-ai-firms-in-race-with-china",
       "metric": "",
-      "titleZh": "",
+      "titleZh": "美国间谍机构与 Anthropic、OpenAI 共享英特尔信息，与中国展开竞争",
       "descZh": "技术社区讨论 · 9 赞同 · 1 条评论。",
-      "translationStatus": "pending"
+      "translationStatus": "ready"
     },
     {
       "id": "hn-51012583",
@@ -569,9 +686,9 @@
       "date": 1797970282000,
       "url": "https://github.com/thom-heinrich/piratecontextprotocol",
       "metric": "",
-      "titleZh": "",
+      "titleZh": "显示 HN：只需一个链接即可授予任何 Web-LLM 对您的资料的读/写访问权限 (PCP)",
       "descZh": "技术社区讨论 · 3 赞同 · 0 条评论。",
-      "translationStatus": "pending"
+      "translationStatus": "ready"
     },
     {
       "id": "hn-51012418",
@@ -582,9 +699,9 @@
       "date": 1797969691000,
       "url": "https://chatgpt.com/plugins/whop",
       "metric": "",
-      "titleZh": "",
+      "titleZh": "Show HN：我帮助构建了一个 ChatGPT 插件来运行您的 Whop 业务",
       "descZh": "技术社区讨论 · 2 赞同 · 2 条评论。",
-      "translationStatus": "pending"
+      "translationStatus": "ready"
     },
     {
       "id": "hn-51011577",
@@ -595,9 +712,9 @@
       "date": 1797966689000,
       "url": "https://github.com/y-times-y/ytimesy",
       "metric": "",
-      "titleZh": "",
+      "titleZh": "Show HN：YtimesY – 一个可以自我修改的开源编码应用程序",
       "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "translationStatus": "pending"
+      "translationStatus": "ready"
     },
     {
       "id": "gh-langchain-ai/langgraph-493363952",
@@ -634,22 +751,22 @@
       "date": 1797964752000,
       "url": "https://www.decodingdiscontinuity.com/p/us-ai-chip-export-controls-china-deepseek-minimax",
       "metric": "",
-      "titleZh": "",
+      "titleZh": "机器经济在两个层面上运行。 AI芯片出口管制达到一级",
       "descZh": "技术社区讨论 · 3 赞同 · 0 条评论。",
-      "translationStatus": "pending"
+      "translationStatus": "ready"
     },
     {
       "id": "hn-51010557",
       "type": "news",
       "source": "Hacker News",
       "title": "Anthropic is speedrunning the \"trust\" problem",
-      "desc": "技术社区讨论 · 325 赞同 · 171 条评论。",
+      "desc": "技术社区讨论 · 340 赞同 · 182 条评论。",
       "date": 1797962400000,
       "url": "https://news.ycombinator.com/item?id=51010557",
       "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 325 赞同 · 171 条评论。",
-      "translationStatus": "pending"
+      "titleZh": "人择正在加速解决“信任”问题",
+      "descZh": "技术社区讨论 · 340 赞同 · 182 条评论。",
+      "translationStatus": "ready"
     },
     {
       "id": "hn-51009617",
@@ -660,9 +777,9 @@
       "date": 1797958835000,
       "url": "https://ahmad2point0.medium.com/the-control-that-worked-and-still-failed-inside-openais-eim1-agent-goal-drift-incident-2f05afd39d97",
       "metric": "",
-      "titleZh": "",
+      "titleZh": "OpenAI 代理计划婚礼而不是优化内核",
       "descZh": "技术社区讨论 · 3 赞同 · 0 条评论。",
-      "translationStatus": "pending"
+      "translationStatus": "ready"
     },
     {
       "id": "hn-51009307",
@@ -673,9 +790,9 @@
       "date": 1797957695000,
       "url": "https://drive.google.com/file/d/1p2g7S1_v95fl-sGnes1tDqI2lko4gN0l/view?usp=sharing",
       "metric": "",
-      "titleZh": "",
+      "titleZh": "显示 HN：DeepSeek-flash-low 的 3D Pelican 搅拌机电影，40 万代币",
       "descZh": "技术社区讨论 · 1 赞同 · 1 条评论。",
-      "translationStatus": "pending"
+      "translationStatus": "ready"
     },
     {
       "id": "hn-51008874",
@@ -686,73 +803,8 @@
       "date": 1797956129000,
       "url": "https://news.ycombinator.com/item?id=51008874",
       "metric": "",
-      "titleZh": "",
+      "titleZh": "一些好的人工智能写作工具",
       "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-51008754",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Show HN: Chess with Me – Bridging the gap between engine analysis and learning",
-      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "date": 1797955737000,
-      "url": "https://chess-with-me.com/welcome",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-51008508",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "OpenAI CEO doomsday prep compound",
-      "desc": "技术社区讨论 · 3 赞同 · 1 条评论。",
-      "date": 1797954739000,
-      "url": "https://nypost.com/2026/12/21/us-news/openai-ceo-sam-altman-spends-30m-on-sprawling-napa-valley-compound-with-doomsday-bunker/",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 3 赞同 · 1 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-51006541",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Facing AI fears, Trump task force says it will enforce laws to protect Americans",
-      "desc": "技术社区讨论 · 1 赞同 · 2 条评论。",
-      "date": 1797946954000,
-      "url": "https://apnews.com/article/trump-ai-guardrails-nvidia-openai-6c095e3a3ca9e7fe69ff90e9dbfdde0c",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 1 赞同 · 2 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-51006229",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "Show HN: Sibillo – open AI harness you can self-host and trust",
-      "desc": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "date": 1797945567000,
-      "url": "https://github.com/sibillo-ai/sibillo",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-51004566",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "OpenAI Voyager rally demo implemented as playable 60hz NES game with Astra 6.3",
-      "desc": "技术社区讨论 · 2 赞同 · 0 条评论。",
-      "date": 1797935586000,
-      "url": "https://shitter.privacy2026.st/benjedwards/status/2135233491688181978#m",
-      "metric": "",
-      "titleZh": "OpenAI Voyager 拉力赛演示通过 Astra 6.3 实现为可玩的 60hz NES 游戏",
-      "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
       "translationStatus": "ready"
     },
     {
@@ -786,12 +838,12 @@
       "type": "news",
       "source": "Hacker News",
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "desc": "技术社区讨论 · 1205 赞同 · 640 条评论。",
+      "desc": "技术社区讨论 · 1215 赞同 · 646 条评论。",
       "date": 1797905896000,
       "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
       "metric": "",
       "titleZh": "DeepSeek 的价格可能会导致 Anthropic 影响政府法规",
-      "descZh": "技术社区讨论 · 1205 赞同 · 640 条评论。",
+      "descZh": "技术社区讨论 · 1215 赞同 · 646 条评论。",
       "translationStatus": "ready"
     },
     {
@@ -808,6 +860,45 @@
       "translationStatus": "ready"
     },
     {
+      "id": "paper-2612.37697",
+      "type": "papers",
+      "source": "HF Daily Papers",
+      "title": "VoxWM: A Self-Evolving Voxel World Model",
+      "desc": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxel World Model), a de",
+      "date": 1797879600000,
+      "url": "https://huggingface.co/papers/2612.37697",
+      "metric": "",
+      "titleZh": "VoxWM：自我进化的体素世界模型",
+      "descZh": "交互式世界模型很难将无限的空间持久性、忠实的编辑、自主动力学和无漂移观察结合起来，因为现有的视频和耦合的 3D 状态管道将内存、物理和外观纠缠在有界的卷展中。我们介绍 VoxWM（自进化体素世界模型），一种 de",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "paper-2612.25545",
+      "type": "papers",
+      "source": "HF Daily Papers",
+      "title": "Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics",
+      "desc": "Language models have well-known scaling laws, popularized as \"Chinchilla-optimal scaling\": grow the model with the data, at about 20 tokens per parameter. We test the rule on ISLA, a transformer for boundary-driven PDEs, trained at 1.3M to 1.05B parameters on 7 to 2,011 simulation cases, AeroZoo's 3D flow problems. Cou",
+      "date": 1797879600000,
+      "url": "https://huggingface.co/papers/2612.25545",
+      "metric": "",
+      "titleZh": "数书籍，而不是单词：物理学中神经偏微分方程代理的标度定律",
+      "descZh": "语言模型具有众所周知的缩放法则，被称为“Chinchilla 最佳缩放”：随着数据增长模型，每个参数大约 20 个标记。我们在 ISLA 上测试了规则，ISLA 是边界驱动偏微分方程的转换器，在 7 到 2,011 个模拟案例（AeroZoo 的 3D 流问题）上以 1.3M 到 1.05B 参数进行训练。凑",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "paper-2612.37522",
+      "type": "papers",
+      "source": "HF Daily Papers",
+      "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
+      "desc": "We focus on whole-body coordination, a central problem in mobile manipulation. Body motion shapes what the hands can reach and exert, while physical interaction constrains how the body can move. For example, a good position for reaching a door handle may leave little room to pull it open, so the robot must start off to",
+      "date": 1797879600000,
+      "url": "https://huggingface.co/papers/2612.37522",
+      "metric": "",
+      "titleZh": "移动操作中的全身协调：何时、如何以及达到什么目的？",
+      "descZh": "我们专注于全身协调，这是移动操控的核心问题。身体运动决定了手可以触及和发挥的范围，而身体互动则限制了身体的移动方式。例如，到达门把手的最佳位置可能会留下很小的空间来拉门，因此机器人必须开始",
+      "translationStatus": "ready"
+    },
+    {
       "id": "paper-2612.36623",
       "type": "papers",
       "source": "HF Daily Papers",
@@ -816,9 +907,9 @@
       "date": 1797879600000,
       "url": "https://huggingface.co/papers/2612.36623",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "情境，而不是技巧：法学硕士决策支持中的情境背景胜过提示技巧",
+      "descZh": "当管理者在决策时参考大型语言模型 (LLM) 时，更好的提示能否弥补缺失的信息？提示建议已转向情境工程，但对于没有单一目标的决策来说，情境信息、提示技术和模型选择的相对权重仍然不清楚。",
+      "translationStatus": "ready"
     },
     {
       "id": "paper-2612.37736",
@@ -829,9 +920,9 @@
       "date": 1797879600000,
       "url": "https://huggingface.co/papers/2612.37736",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "近距离接触：去中心化多智能体策略学习，实现接触丰富的具体交互",
+      "descZh": "丰富的接触互动是物理协助和密切合作的核心，但也提出了一个具有挑战性的协调问题：代理必须进行有意的接触，避免相互渗透，并在仅使用部分的、以自我为中心的观察的同时不断地相互适应。我们将这个问题表述为去中心化",
+      "translationStatus": "ready"
     },
     {
       "id": "paper-2612.37715",
@@ -842,9 +933,9 @@
       "date": 1797879600000,
       "url": "https://huggingface.co/papers/2612.37715",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "Camsistency：通过免训练注意力路由实现一致的多轨迹视频重新渲染",
+      "descZh": "摄像机控制的视频扩散模型沿着新颖的摄像机轨迹重新渲染动态场景的单目视频。然而，沿着多个轨迹，它们独立地生成每个视图，并且在未观察到的区域（输入视频中不可见的区域）中的视图不一致。现有的方法要么",
+      "translationStatus": "ready"
     },
     {
       "id": "paper-2612.37516",
@@ -855,9 +946,9 @@
       "date": 1797879600000,
       "url": "https://huggingface.co/papers/2612.37516",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "RUA-Arena：机器人使用代理的递归自我改进基准测试",
+      "descZh": "机器人使用代理 (RUA) 将基础模型与代码、技能和内存的软件工具配对，通过物理试验和错误实现迭代式自我改进。现有的机器人基准测试主要比较一种固定装置下的模型或检查单个系统内的自我改进，但如何竞争仍是未知数。",
+      "translationStatus": "ready"
     },
     {
       "id": "paper-2612.36561",
@@ -868,9 +959,9 @@
       "date": 1797879600000,
       "url": "https://huggingface.co/papers/2612.36561",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "MedTrace：用于医学图像推理的可逐步验证的数据和强化学习",
+      "descZh": "具有可验证奖励的强化学习（RLVR）具有先进的医学视觉语言模型（Med-VLM），但仅结果监督使中间视觉推理未经验证。可靠的诊断需要在得出结论之前有严格的临床轨迹；将这个多步骤过程分解为一个 si",
+      "translationStatus": "ready"
     },
     {
       "id": "paper-2612.36271",
@@ -881,9 +972,9 @@
       "date": 1797879600000,
       "url": "https://huggingface.co/papers/2612.36271",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "RwR：在没有重建损失的情况下重建高分辨率特征",
+      "descZh": "通用特征上采样器从任意视觉基础模型 (VFM) 中恢复高分辨率 (HR) 特征，这是通过将低分辨率 (LR) 特征与预测内核聚合来完成的。在这里，内核单独决定了 LR 特征的聚合方式，使其成为通用特征上采样的关键组件",
+      "translationStatus": "ready"
     },
     {
       "id": "paper-2612.37754",
@@ -894,9 +985,9 @@
       "date": 1797879600000,
       "url": "https://huggingface.co/papers/2612.37754",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "EgoUniVerse：通过类似视频的具体表示进行统一的以自我为中心的世界建模",
+      "descZh": "在以自我为中心的视频中，佩戴者的运动塑造了摄像机轨迹和视觉观察，本质上耦合了视频、摄像机和全身运动。我们提出了 EgoUniVerse，一个统一的以自我为中心的世界模型，它联合建模视频、公制头部摄像头轨迹和重力对齐的全身运动。作为",
+      "translationStatus": "ready"
     },
     {
       "id": "paper-2612.37737",
@@ -907,9 +998,9 @@
       "date": 1797879600000,
       "url": "https://huggingface.co/papers/2612.37737",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "VOVR：有效的仅视觉视频恢复",
+      "descZh": "大多数现有的生成视频超分辨率（VSR）或视频恢复（VR）方法都是根据大规模文本视觉数据预训练的文本到图像（T2I）或文本到视频（T2V）扩散模型改编的。然而，这些模型经常遇到时间一致性问题（例如，基于 T2I 的方法）或细节语法问题",
+      "translationStatus": "ready"
     },
     {
       "id": "paper-2612.36757",
@@ -920,9 +1011,9 @@
       "date": 1797879600000,
       "url": "https://huggingface.co/papers/2612.36757",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "使用视频生成先验进行 3D 场景到场景转换",
+      "descZh": "场景到场景转换旨在跨视点一致地改变 3D 场景的外观，但大规模收集配对多视图编辑数据仍然是一个瓶颈。我们提出了 S2S3D，这是一个统一的框架，它将用于编辑稀疏锚点视图的图像编辑器与用于多视频的共享视频生成先验配对。",
+      "translationStatus": "ready"
     },
     {
       "id": "paper-2612.37373",
@@ -933,9 +1024,9 @@
       "date": 1797879600000,
       "url": "https://huggingface.co/papers/2612.37373",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "VAgentX：统一视频代理功能和评估",
+      "descZh": "专业视频代理通过结构化制作工作流程讲述多镜头故事，而通用代理工具现在可以将此类工作流程加载为可重用技能。仅对最终视频进行评分的基准无法判断这些机制是否在传输过程中幸存下来，也无法判断代理在生成后会做什么",
+      "translationStatus": "ready"
     },
     {
       "id": "paper-2612.36354",
@@ -946,9 +1037,9 @@
       "date": 1797879600000,
       "url": "https://huggingface.co/papers/2612.36354",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "一致并非一致：衡量法学硕士评审团的共同分歧",
+      "descZh": "法学硕士法官小组越来越多地评估模型输出，法官之间的一致意见通常被视为他们跟踪人类判断的证据。在涵盖聊天机器人偏好、摘要和机器翻译的七个基准中，我们发现六名法官彼此之间的一致性比人类的一致性更高。然而，t",
+      "translationStatus": "ready"
     },
     {
       "id": "paper-2612.37744",
@@ -959,9 +1050,9 @@
       "date": 1797879600000,
       "url": "https://huggingface.co/papers/2612.37744",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "嵌套 MoE：从一个预训练的 MoE 跨内存预算学习模型系列",
+      "descZh": "专家混合 (MoE) 模型每个令牌激活很少的专家，但将所有路由的专家保留在内存中，因此一个固定的检查点无法满足不同的内存预算。每层训练单独的检查点会成倍增加存储空间，而宽度切片超网会扭曲预训练的投影，一次性剪枝器会破坏推理逻辑",
+      "translationStatus": "ready"
     },
     {
       "id": "paper-2612.36899",
@@ -972,9 +1063,9 @@
       "date": 1797879600000,
       "url": "https://huggingface.co/papers/2612.36899",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "WorkX：隐私优先且经济高效的人工智能助手",
+      "descZh": "随着桌面代理越来越多地集成到日常工作流程中，它们对云推理的依赖引起了人们对数据隐私和推理成本的担忧。最近的进步使设备上的模型能够处理各种桌面任务。然而，复杂的、长期的任务通常需要互补的",
+      "translationStatus": "ready"
     },
     {
       "id": "paper-2612.36781",
@@ -985,9 +1076,9 @@
       "date": 1797879600000,
       "url": "https://huggingface.co/papers/2612.36781",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "Mira-Action：机器人世界模型的规范视觉动作地图",
+      "descZh": "预训练的视频扩散模型提供了丰富的运动和交互先验，但低维、特定于实施例的机器人命令缺乏与其视觉表示的直接对齐。我们介绍 Mira-Action，一种视觉动作表示形式，将机器人运动表示为像素对齐的规范序列",
+      "translationStatus": "ready"
     },
     {
       "id": "paper-2612.28209",
@@ -998,9 +1089,9 @@
       "date": 1797879600000,
       "url": "https://huggingface.co/papers/2612.28209",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "知道这一点，知道如何，不知道何时：法学硕士推理中的条件知识失败",
+      "descZh": "语言模型可以知道规则以及如何使用它，但很难判断它何时适用。我们在七个推理任务系列中测试了条件知识的这方面。我们将熟悉的规则有助于解决的问题与导致错误的类似问题配对。模型在一个提示中判断是否使用该规则",
+      "translationStatus": "ready"
     },
     {
       "id": "paper-2612.37602",
@@ -1011,9 +1102,9 @@
       "date": 1797879600000,
       "url": "https://huggingface.co/papers/2612.37602",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "AlienLab：通过基于视觉的实验发现反事实的科学定律",
+      "descZh": "我们推出 AlienLab，这是一个评估 AI 代理能否通过自己的实验发现新科学定律的基准。 AlienLab 由 116 个光线追踪 3D 实验室组成，这些实验室是根据物理、化学、生物和地球科学领域的大学级实验构建的，每个实验室各有 3 个实例，总共 348 个。钴",
+      "translationStatus": "ready"
     },
     {
       "id": "paper-2612.36998",
@@ -1024,9 +1115,9 @@
       "date": 1797879600000,
       "url": "https://huggingface.co/papers/2612.36998",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "循环可以提高 LLM 自我评估",
+      "descZh": "准确的自我评估对于值得信赖的大型语言模型 (LLM) 至关重要，但这些模型往往过于自信。虽然显式推理中涉及的额外计算有利于自我评估，但生成的推理内容也可能会干扰自我评估。循环法学硕士提供了一种增强推理能力的方法",
+      "translationStatus": "ready"
     },
     {
       "id": "paper-2612.36522",
@@ -1037,9 +1128,9 @@
       "date": 1797879600000,
       "url": "https://huggingface.co/papers/2612.36522",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "实践能力巩固的多教师政策蒸馏基准测试",
+      "descZh": "在策略蒸馏（OPD）在大型语言模型后训练中引起了广泛关注，特别是在工业界，多教师在策略蒸馏（MOPD）将领域专业教师整合为一名学生。但学术研究滞后于工业实践。大多数 OPD 研究考虑",
+      "translationStatus": "ready"
     },
     {
       "id": "hn-50989593",
@@ -1068,6 +1159,32 @@
       "translationStatus": "ready"
     },
     {
+      "id": "paper-2612.35528",
+      "type": "papers",
+      "source": "HF Daily Papers",
+      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+      "desc": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only pa",
+      "date": 1797793200000,
+      "url": "https://huggingface.co/papers/2612.35528",
+      "metric": "",
+      "titleZh": "Atlas：用于生成基于地图的世界的持久空间记忆",
+      "descZh": "视频世界建模的最新发展允许对生成的环境进行交互式探索。然而，这些模型很难保持对世界的一致记忆：当返回到之前探索过的区域时，它们会生成一个与之前观察到的世界不同的世界。仅检索过去的帧",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "paper-2612.34680",
+      "type": "papers",
+      "source": "HF Daily Papers",
+      "title": "Plans, Not Positions: Discrete Step Codes as Compact, Editable Text Latents",
+      "desc": "Concept models first write a compact latent that fixes what an answer will say, then decode it into text. They are judged by that text, which hides whether a failure lies in the latent or in the generator that predicts it. We measure the two apart. Decoding the encoded reference answer, we ask how many entropy-coded bi",
+      "date": 1797793200000,
+      "url": "https://huggingface.co/papers/2612.34680",
+      "metric": "",
+      "titleZh": "计划，而不是位置：离散步骤代码作为紧凑、可编辑的潜在文本",
+      "descZh": "概念模型首先编写一个紧凑的潜在变量来确定答案的内容，然后将其解码为文本。它们是根据该文本来判断的，该文本隐藏了故障是存在于潜在故障中还是存在于预测故障的生成器中。我们将两者分开测量。解码编码的参考答案，我们问有多少个熵编码的bi",
+      "translationStatus": "ready"
+    },
+    {
       "id": "paper-2612.34425",
       "type": "papers",
       "source": "HF Daily Papers",
@@ -1076,9 +1193,9 @@
       "date": 1797793200000,
       "url": "https://huggingface.co/papers/2612.34425",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "通过保留状态信用分配强化基于内存的搜索代理",
+      "descZh": "基于内存的搜索代理将交互历史压缩到紧凑的内存中，限制多轮搜索期间的上下文增长。然而，在记忆更新过程中，有用的证据可能会被遗漏或扭曲，因此仅成功检索并不能确保以后的回合可以使用它。结果层面的监督不展开",
+      "translationStatus": "ready"
     },
     {
       "id": "paper-2612.35410",
@@ -1089,9 +1206,9 @@
       "date": 1797793200000,
       "url": "https://huggingface.co/papers/2612.35410",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "BeyondDRC：在模拟 IC 布局中针对人类专家对 LLM 代理进行压力测试",
+      "descZh": "通过 DRC、LVS、寄生提取和布局后 SPICE 仿真等基本验证是 LLM 生成的模拟 IC 布局的标准成功标准。然而，在依赖于布局和可靠性的影响下，“经过验证的”代理布局仍然可能会失败或严重退化。现有的基准测试忽略了这个差距：t",
+      "translationStatus": "ready"
     },
     {
       "id": "paper-2612.35385",
@@ -1102,9 +1219,9 @@
       "date": 1797793200000,
       "url": "https://huggingface.co/papers/2612.35385",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "利用补充项目信息进行生成推荐",
+      "descZh": "语义 ID (SID) 将连续的项目表示压缩为离散代码以进行生成推荐。然而，仅依赖单个 SID 在两个方面限制了可用于预测的信息：单个 SID 空间难以捕获不同的项目关系，并且量化模糊了细粒度",
+      "translationStatus": "ready"
     },
     {
       "id": "paper-2612.35151",
@@ -1115,9 +1232,9 @@
       "date": 1797793200000,
       "url": "https://huggingface.co/papers/2612.35151",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "来自用户反馈的对比自我蒸馏",
+      "descZh": "生产中部署的大型语言模型会生成大量真实的用户交互。用户很少提供明确的分数，但经常在后续消息中纠正错误、澄清要求或表达不满，这使得后续的用户消息成为廉价但丰富的学习信号。自蒸馏法",
+      "translationStatus": "ready"
     },
     {
       "id": "paper-2612.10888",
@@ -1128,9 +1245,9 @@
       "date": 1797793200000,
       "url": "https://huggingface.co/papers/2612.10888",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "ProxyEditor：通过编辑本地可执行 3D 代理学习与任务无关的视频编辑",
+      "descZh": "虽然现代视频编辑器可以可靠地处理传统的空间和外观编辑，但即使是前沿的闭源系统也难以完成需要时间编排、因果推理或参考引导的结构转换的更艰巨的任务。端到端编辑器将时空规划与像素合成结合在一起，使得",
+      "translationStatus": "ready"
     },
     {
       "id": "paper-2612.34255",
@@ -1141,9 +1258,9 @@
       "date": 1797793200000,
       "url": "https://huggingface.co/papers/2612.34255",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "VS-Code Bench：评估编码代理作为通用视觉问题解决者的能力",
+      "descZh": "基于扩散或流匹配的视觉生成模型通过将提示与学习的潜在空间中的视觉内容对齐来生成高保真图像和视频。这些空间是不透明的：当生成或编辑失败时，错误很难直接追溯到其来源或单独纠正。相反，p",
+      "translationStatus": "ready"
     },
     {
       "id": "paper-2612.34253",
@@ -1154,9 +1271,9 @@
       "date": 1797793200000,
       "url": "https://huggingface.co/papers/2612.34253",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "RepeatMem：长视野代理内存中范围完整查询的范围感知检索",
+      "descZh": "长期 LLM 代理越来越依赖外部记忆，但范围完整的查询仍然具有挑战性，因为在查询定义的范围内省略证据可能会改变有效答案。现有方法面临着覆盖率与成本的权衡：全扫描检索可以避免候选遗漏，但必须重复扫描",
+      "translationStatus": "ready"
     },
     {
       "id": "paper-2612.34997",
@@ -1167,9 +1284,9 @@
       "date": 1797793200000,
       "url": "https://huggingface.co/papers/2612.34997",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "观看并非使用：通过 OV-Circuit 归因进行免培训 LLM 重新排名",
+      "descZh": "当检索到的段落提供了回答查询所需的信息时，它们就与查询相关。现有的免训练 LLM 重排序器根据查询键 (QK) 注意力分数来估计这种相关性，假设受到较高关注的段落更相关。然而，QK 注意力仅反映模型在哪里",
+      "translationStatus": "ready"
     },
     {
       "id": "paper-2612.35523",
@@ -1180,100 +1297,9 @@
       "date": 1797793200000,
       "url": "https://huggingface.co/papers/2612.35523",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "paper-2612.35623",
-      "type": "papers",
-      "source": "HF Daily Papers",
-      "title": "RenderWeave: Toward Texture-Free Games through Object-Centric Neural Rendering",
-      "desc": "Game objects conventionally get their appearance from textures and materials that must be authored separately for every object. We investigate a step toward texture-free games with RenderWeave, a neural renderer that combines per-object visual references with engine depth, object-ID masks, and a scene prompt to synthes",
-      "date": 1797793200000,
-      "url": "https://huggingface.co/papers/2612.35623",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "paper-2612.35593",
-      "type": "papers",
-      "source": "HF Daily Papers",
-      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
-      "desc": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken di",
-      "date": 1797793200000,
-      "url": "https://huggingface.co/papers/2612.35593",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "paper-2612.35476",
-      "type": "papers",
-      "source": "HF Daily Papers",
-      "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
-      "desc": "Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside an isolated sandbox with fixed query budg",
-      "date": 1797793200000,
-      "url": "https://huggingface.co/papers/2612.35476",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "paper-2612.35514",
-      "type": "papers",
-      "source": "HF Daily Papers",
-      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
-      "desc": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution revea",
-      "date": 1797793200000,
-      "url": "https://huggingface.co/papers/2612.35514",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "paper-2612.35527",
-      "type": "papers",
-      "source": "HF Daily Papers",
-      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
-      "desc": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We study how often retrieval is needed in s",
-      "date": 1797793200000,
-      "url": "https://huggingface.co/papers/2612.35527",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "paper-2612.34022",
-      "type": "papers",
-      "source": "HF Daily Papers",
-      "title": "Experience Prompting: In-context Adaptation to Object Physics in Video Models",
-      "desc": "Video generative models hold great promise as visual world models for embodied agents. However, their predictions rely largely on appearance priors from pre-training (e.g., how brittle an object looks in a static image), rather than on the agent's visual experience with the objects at hand and the physical properties i",
-      "date": 1797793200000,
-      "url": "https://huggingface.co/papers/2612.34022",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "paper-2612.34617",
-      "type": "papers",
-      "source": "HF Daily Papers",
-      "title": "Turath-Nusantara: A Clean-Room Unicode 16.0 Benchmark and Neuro-Symbolic Toolkit for Kitab Kuning, Pegon, Jawi, and Pesantren Makna Gandul",
-      "desc": "Southeast Asian Islamic textual heritage, spanning unvocalized Classical Arabic (Kitab Kuning Gundul), Javanese/Sundanese/Madurese Aksara Pegon, Malay Aksara Jawi, and Pesantren interlinear grammatical glosses (Makna Gandul / rumuz), remains severely underserved by modern large language models (LLMs). Existing benchmar",
-      "date": 1797793200000,
-      "url": "https://huggingface.co/papers/2612.34617",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "像素之前的状态：表示空间中的大规模文本到视频生成",
+      "descZh": "视觉基础模型学习的视频表示将场景语义和动态编码为超越像素外观的时空世界状态。虽然表示自动编码器已显示出图像生成的前景，但表示空间视频生成在很大程度上仍未得到充分探索，具有更高的维度",
+      "translationStatus": "ready"
     },
     {
       "id": "hn-50979897",
@@ -1341,6 +1367,32 @@
       "translationStatus": "ready"
     },
     {
+      "id": "paper-2612.23584",
+      "type": "papers",
+      "source": "HF Daily Papers",
+      "title": "A Gated MLP Is a Mixture of Rank-1 Experts",
+      "desc": "We show that gated MLPs and mixture-of-experts (MoE) layers, two standard components of modern AI models, are more closely related than commonly recognized. In fact, a gated MLP is a special case of an MoE layer. To be precise, a gated MLP of hidden width m is functionally equivalent to an MoE with m rank-1 experts who",
+      "date": 1797706800000,
+      "url": "https://huggingface.co/papers/2612.23584",
+      "metric": "",
+      "titleZh": "门控 MLP 是 1 级专家的混合体",
+      "descZh": "我们证明，门控 MLP 和专家混合 (MoE) 层是现代人工智能模型的两个标准组件，它们之间的关系比普遍认为的更为密切。事实上，门控 MLP 是 MoE 层的一个特例。准确地说，隐藏宽度为 m 的门控 MLP 在功能上相当于具有 m 个 1 级专家的 MoE，",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "paper-2612.32866",
+      "type": "papers",
+      "source": "HF Daily Papers",
+      "title": "ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels",
+      "desc": "Most 4-bit AdamW optimizers shrink optimizer states from 8.0 to 1.00 or 0.51 B/p yet keep a 4.0 B/p FP32 master copy, stalling persistent memory near 4.51-5.52 B/p. We present ZipSRAdamW (v0.1.0, Triton v3.1, Schema v2), a pure Python and Triton optimizer that deletes the FP32 master copy on dense 2D blocks while keepi",
+      "date": 1797706800000,
+      "url": "https://huggingface.co/papers/2612.32866",
+      "metric": "",
+      "titleZh": "ZipSRAdamW：通过 Emb32/LN32 保护、零除预处理器空间随机舍入和单通道融合 Triton 内核的无主 4 位 AdamW",
+      "descZh": "大多数 4 位 AdamW 优化器将优化器状态从 8.0 缩小到 1.00 或 0.51 B/p，但仍保留 4.0 B/p FP32 主副本，使持久内存停滞在 4.51-5.52 B/p 附近。我们推出了 ZipSRAdamW（v0.1.0、Triton v3.1、Schema v2），这是一个纯 Python 和 Triton 优化器，可以删除密集 2D 块上的 FP32 主副本，同时保留",
+      "translationStatus": "ready"
+    },
+    {
       "id": "paper-2612.33016",
       "type": "papers",
       "source": "HF Daily Papers",
@@ -1349,9 +1401,9 @@
       "date": 1797706800000,
       "url": "https://huggingface.co/papers/2612.33016",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "超越编码的泛化：编码代理和专用代理的实证比较",
+      "descZh": "大型语言模型 (LLM) 的最新进展使通用编码代理和高度专业化的专用代理能够处理复杂的现实世界任务。这就提出了一个关键问题：编码代理现在是否足够先进，足以使定制工程变得过时，或者专业代理是否仍然提供",
+      "translationStatus": "ready"
     },
     {
       "id": "paper-2612.33075",
@@ -1362,9 +1414,9 @@
       "date": 1797706800000,
       "url": "https://huggingface.co/papers/2612.33075",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "理解递归自我完善中的“递归”：自动化内核优化的教训",
+      "descZh": "在内核优化期间，编码代理处于局部最优状态，因为连续的编辑围绕不变的硬件瓶颈进行调整。递归自我改进询问执行体验是否不仅可以改进目标内核，还可以改进指导未来搜索的优化器 - 并帮助构建更强大的成功",
+      "translationStatus": "ready"
     },
     {
       "id": "paper-2612.33171",
@@ -1375,9 +1427,9 @@
       "date": 1797706800000,
       "url": "https://huggingface.co/papers/2612.33171",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "PostTrainBench-Pro：人工智能代理在受控计算下训练后域级功能的能力如何？",
+      "descZh": "人工智能代理越来越多地用于训练模型后，但现有的基准测试每次运行都会优化一个基准测试，在挂钟时间内测量计算，并且仅在训练后检测污染。我们引入了 PostTrainBench-Pro，它评估智能体是否可以在受控域中提高模型的能力",
+      "translationStatus": "ready"
     },
     {
       "id": "hn-50955810",
@@ -1390,58 +1442,6 @@
       "metric": "",
       "titleZh": "DeepSeek V4.1 Flash 1214 – ARC-AGI 结果",
       "descZh": "技术社区讨论 · 1 赞同 · 0 条评论。",
-      "translationStatus": "ready"
-    },
-    {
-      "id": "paper-2612.32299",
-      "type": "papers",
-      "source": "HF Daily Papers",
-      "title": "Rosace: Serving Many Few-Step Diffusion Models for Image Generation and Editing",
-      "desc": "Model-as-a-service platforms serve a growing catalog of image generation and editing models, many of which are now distilled from 50-100 denoising steps down to 4-8. Serving such catalogs on shared GPUs requires adapting GPU allocation to bursty demand across models and uneven costs across each model's VLM encode, DiT ",
-      "date": 1797620400000,
-      "url": "https://huggingface.co/papers/2612.32299",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "hn-50955764",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "DeepSeek 1214 (552B Q4) on an 8GB MacBook Neo, M1 Air and 2018 ThinkPad T480 [pdf]",
-      "desc": "技术社区讨论 · 4 赞同 · 0 条评论。",
-      "date": 1797620247000,
-      "url": "https://burrittcenter.com/insights/deepseek-1214-three-laptops/burritt-center-deepseek-three-laptops-engineering-brief.pdf",
-      "metric": "",
-      "titleZh": "DeepSeek 1214 (552B Q4) 在 8GB MacBook Neo、M1 Air 和 2018 ThinkPad T480 上 [pdf]",
-      "descZh": "技术社区讨论 · 4 赞同 · 0 条评论。",
-      "translationStatus": "ready"
-    },
-    {
-      "id": "hn-50955715",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "DeepSeek v4.1 Flash 1214 results on ARC-AGI",
-      "desc": "技术社区讨论 · 2 赞同 · 0 条评论。",
-      "date": 1797620010000,
-      "url": "https://twitter.com/arcprize/status/2133997306588348565",
-      "metric": "",
-      "titleZh": "DeepSeek v4.1 Flash 1214 在 ARC-AGI 上的结果",
-      "descZh": "技术社区讨论 · 2 赞同 · 0 条评论。",
-      "translationStatus": "ready"
-    },
-    {
-      "id": "hn-50954715",
-      "type": "news",
-      "source": "Hacker News",
-      "title": "LOL – Latest DeepSeek tried to 'grap' my codebase",
-      "desc": "技术社区讨论 · 6 赞同 · 0 条评论。",
-      "date": 1797615739000,
-      "url": "https://news.ycombinator.com/item?id=50954715",
-      "metric": "",
-      "titleZh": "哈哈 – 最新的 DeepSeek 试图“抓住”我的代码库",
-      "descZh": "技术社区讨论 · 6 赞同 · 0 条评论。",
       "translationStatus": "ready"
     },
     {
@@ -1466,9 +1466,9 @@
       "date": 1797534000000,
       "url": "https://huggingface.co/papers/2612.30107",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "当共享输入阻止重尾减慢模型选择时：极小极大分离",
+      "descZh": "在具有相似性能的模型中进行选择可能需要进行多次评估，特别是当罕见的大损失影响其排名时。我们研究对常见输入的评估模型如何通过预期缺口（ES）、固定上尾分数的平均损失以及剩余的目标来改变最佳选择率。",
+      "translationStatus": "ready"
     },
     {
       "id": "paper-2612.30616",
@@ -1479,9 +1479,9 @@
       "date": 1797534000000,
       "url": "https://huggingface.co/papers/2612.30616",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "第三弧：诊断未知规则互动游戏中LLM代理的感知瓶颈",
+      "descZh": "我们引入了 THIRD-ARC，一个通过动作选择报告评估 LLM 代理感知的框架，使用 ARC-AGI-3 中的文本整数网格观察，这是具有未知规则、控制和目标的交互式游戏的基准。它自动标记屏幕变化并使用 LLM 判断来比较屏幕变化",
+      "translationStatus": "ready"
     },
     {
       "id": "paper-2612.31345",
@@ -1492,9 +1492,9 @@
       "date": 1797534000000,
       "url": "https://huggingface.co/papers/2612.31345",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "AuroRUA：通过反射微调将 VLM 训练成开源机器人使用代理",
+      "descZh": "虽然专有视觉语言模型（VLM）在机器人操作方面表现出了卓越的性能，但训练相应的开源机器人使用代理的方法仍然是一个悬而未决的问题。为此，我们推出了 AuroRUA，这是一种使用适当的安全带和有效的自我训练 SC 进行训练的机器人使用代理。",
+      "translationStatus": "ready"
     },
     {
       "id": "paper-2612.31265",
@@ -1505,22 +1505,48 @@
       "date": 1797534000000,
       "url": "https://huggingface.co/papers/2612.31265",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "去中心化代理群：代理如何沟通和协调？",
+      "descZh": "代理群承诺通过并行探索、相互验证和累积协作来扩展推理时间计算。然而，目前尚不清楚群体何时优于个体代理，以及哪些设计选择可以实现有效的协作。我们系统地解开沟通、工作空间和内部的纠缠",
+      "translationStatus": "ready"
     },
     {
-      "id": "paper-2612.30173",
+      "id": "paper-2612.29375",
       "type": "papers",
       "source": "HF Daily Papers",
-      "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
-      "desc": "Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manipulation with fixed goals and allow execution to pause during deliberation. Robots with proa",
-      "date": 1797534000000,
-      "url": "https://huggingface.co/papers/2612.30173",
+      "title": "WAMology: What Matters in World Action Modeling",
+      "desc": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit them from prior work. ",
+      "date": 1797515250000,
+      "url": "https://huggingface.co/papers/2612.29375",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "WAMology：世界行动建模中最重要的是什么",
+      "descZh": "世界动作模型 (WAM) 共同预测未来的视频和动作，通常基于预先训练的语言条件视频模型来生成通用机器人策略。由于 WAM 的训练成本很高，因此其众多的设计选择在很大程度上仍未得到充分研究，并且新模型通常继承了之前的工作。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "paper-2612.18237",
+      "type": "papers",
+      "source": "HF Daily Papers",
+      "title": "SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation",
+      "desc": "Object-goal navigation (ObjectNav) requires an agent to find a target object in an unknown environment. Existing zero-shot methods primarily guide exploration toward unexplored areas, while viewpoint optimization is typically applied only after a target candidate has been detected. Consequently, a target requiring fine",
+      "date": 1797447600000,
+      "url": "https://huggingface.co/papers/2612.18237",
+      "metric": "",
+      "titleZh": "SAFARI：针对零样本对象导航的功能区域的目标自适应搜索",
+      "descZh": "对象目标导航（ObjectNav）需要代理在未知环境中找到目标对象。现有的零样本方法主要引导探索未探索的区域，而视点优化通常仅在检测到目标候选后才应用。因此，需要精细的目标",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "paper-2612.36984",
+      "type": "papers",
+      "source": "HF Daily Papers",
+      "title": "NeuraTensor: Binary Spikes as the Input of a Selective State-Space Layer, and the Cost of a Narrow Surrogate Gradient",
+      "desc": "NeuraTensor is an open-source PyTorch library for sequence models in which a layer of leaky integrate-and-fire neurons feeds a selective state-space layer: the binary spike vector is the only input of that layer and also sets its step size and projections. We describe the block and its implementation and measure a 414,",
+      "date": 1797447600000,
+      "url": "https://huggingface.co/papers/2612.36984",
+      "metric": "",
+      "titleZh": "NeuraTensor：二元尖峰作为选择性状态空间层的输入，以及窄代理梯度的成本",
+      "descZh": "NeuraTensor 是一个用于序列模型的开源 PyTorch 库，其中一层泄漏集成和激发神经元为选择性状态空间层提供数据：二进制尖峰向量是该层的唯一输入，并且还设置其步长和投影。第414章 414",
+      "translationStatus": "ready"
     },
     {
       "id": "hf-google/gmr-v4",
@@ -1609,9 +1635,9 @@
       "date": 1796842800000,
       "url": "https://huggingface.co/papers/2612.16076",
       "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
+      "titleZh": "Video-CER：通过反事实证据奖励进行无注释的接地视频理解",
+      "descZh": "视频问答模型通常会正确回答，但不会透露视频中支持答案的位置，从而使得预测难以验证。时间基础试图解决这个问题，但训练它通常依赖于时间注释，这些注释成本昂贵、噪音大且难以扩展。我们提出Video-CER（V",
+      "translationStatus": "ready"
     },
     {
       "id": "gh-vllm-project/vllm-473604175",
@@ -1705,6 +1731,32 @@
       "translationStatus": "ready"
     },
     {
+      "id": "hf-zai-org/GLM-5.4-BF16",
+      "type": "models",
+      "source": "Hugging Face",
+      "title": "zai-org/GLM-5.4-BF16",
+      "desc": "模型仓库创建记录 · 发布日期不等于模型正式发布日期，请以 Model Card 为准。",
+      "date": 1796129126000,
+      "url": "https://huggingface.co/zai-org/GLM-5.4-BF16",
+      "metric": "",
+      "titleZh": "新模型：zai-org/GLM-5.4-BF16",
+      "descZh": "模型仓库创建记录 · 发布日期不等于模型正式发布日期，请以 Model Card 为准。",
+      "translationStatus": "ready"
+    },
+    {
+      "id": "hf-zai-org/GLM-5.4",
+      "type": "models",
+      "source": "Hugging Face",
+      "title": "zai-org/GLM-5.4",
+      "desc": "模型仓库创建记录 · 发布日期不等于模型正式发布日期，请以 Model Card 为准。",
+      "date": 1796129093000,
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "metric": "",
+      "titleZh": "新模型：zai-org/GLM-5.4",
+      "descZh": "模型仓库创建记录 · 发布日期不等于模型正式发布日期，请以 Model Card 为准。",
+      "translationStatus": "ready"
+    },
+    {
       "id": "hf-google/medgemma-2-26B-A4B-it",
       "type": "models",
       "source": "Hugging Face",
@@ -1755,19 +1807,6 @@
       "titleZh": "版本发布：vllm · v0.34.0",
       "descZh": "vllm-project/vllm · 正式 Release，点击查看版本说明。",
       "translationStatus": "ready"
-    },
-    {
-      "id": "paper-2612.35377",
-      "type": "papers",
-      "source": "HF Daily Papers",
-      "title": "The Cost of Sounding Different: Accent Bias in Audio Language Models",
-      "desc": "Audio language models (LMs) are now integrated into high-stakes, decision-oriented settings: hiring pipelines, oral assessments, and language proficiency tests. Prior work in natural language processing has primarily focused on how LMs respond to socially-driven textual variation. With the growing use of LMs that nativ",
-      "date": 1793991600000,
-      "url": "https://huggingface.co/papers/2612.35377",
-      "metric": "",
-      "titleZh": "",
-      "descZh": "",
-      "translationStatus": "pending"
     },
     {
       "id": "gh-sgl-project/sglang-432026534",
@@ -2143,32 +2182,6 @@
       "url": "https://huggingface.co/zai-org/GLM-5.1-FP8",
       "metric": "",
       "titleZh": "新模型：zai-org/GLM-5.1-FP8",
-      "descZh": "模型仓库创建记录 · 发布日期不等于模型正式发布日期，请以 Model Card 为准。",
-      "translationStatus": "ready"
-    },
-    {
-      "id": "hf-zai-org/GLM-5.1",
-      "type": "models",
-      "source": "Hugging Face",
-      "title": "zai-org/GLM-5.1",
-      "desc": "模型仓库创建记录 · 发布日期不等于模型正式发布日期，请以 Model Card 为准。",
-      "date": 1775208527000,
-      "url": "https://huggingface.co/zai-org/GLM-5.1",
-      "metric": "",
-      "titleZh": "新模型：zai-org/GLM-5.1",
-      "descZh": "模型仓库创建记录 · 发布日期不等于模型正式发布日期，请以 Model Card 为准。",
-      "translationStatus": "ready"
-    },
-    {
-      "id": "hf-zai-org/GLM-5",
-      "type": "models",
-      "source": "Hugging Face",
-      "title": "zai-org/GLM-5",
-      "desc": "模型仓库创建记录 · 发布日期不等于模型正式发布日期，请以 Model Card 为准。",
-      "date": 1770785746000,
-      "url": "https://huggingface.co/zai-org/GLM-5",
-      "metric": "",
-      "titleZh": "新模型：zai-org/GLM-5",
       "descZh": "模型仓库创建记录 · 发布日期不等于模型正式发布日期，请以 Model Card 为准。",
       "translationStatus": "ready"
     },
